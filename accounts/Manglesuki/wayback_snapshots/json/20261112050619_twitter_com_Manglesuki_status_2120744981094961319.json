@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1886054681635704832",
+    "conversation_id": "2120470223094788149",
+    "created_at": "2026-11-12T05:06:19.000Z",
+    "display_text_range": [
+      9,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T06:06:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120744981094961319"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2081739776336744449",
+          "start": 0,
+          "username": "kkilo52"
+        },
+        {
+          "end": 20,
+          "id": "1013526829",
+          "start": 9,
+          "username": "TGbabycost"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120744981094961319",
+    "in_reply_to_user_id": "2081739776336744449",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120575912743956796",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kkilo52 @TGbabycost 你这个疯狗还有人喊你老师🤤"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2400,
+        "media_key": "3_2120575903579389952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW3MjIwaQAAC9Gc.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886054681635704832",
+        "conversation_id": "2120470223094788149",
+        "created_at": "2026-11-12T05:06:19.000Z",
+        "display_text_range": [
+          9,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T06:06:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120744981094961319"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2081739776336744449",
+              "start": 0,
+              "username": "kkilo52"
+            },
+            {
+              "end": 20,
+              "id": "1013526829",
+              "start": 9,
+              "username": "TGbabycost"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120744981094961319",
+        "in_reply_to_user_id": "2081739776336744449",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120575912743956796",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kkilo52 @TGbabycost 你这个疯狗还有人喊你老师🤤"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120575903579389952"
+          ]
+        },
+        "author_id": "2081739776336744449",
+        "conversation_id": "2120470223094788149",
+        "created_at": "2026-11-11T17:54:30.000Z",
+        "display_text_range": [
+          12,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T18:54:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120575912743956796"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1886054681635704832",
+              "start": 0,
+              "username": "Manglesuki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9HhEyR6O4u",
+              "end": 57,
+              "expanded_url": "https://x.com/kkilo52/status/2120575912743956796/photo/1",
+              "media_key": "3_2120575903579389952",
+              "start": 34,
+              "url": "https://t.co/9HhEyR6O4u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120575912743956796",
+        "in_reply_to_user_id": "1886054681635704832",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120575903579389952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 67,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120572647092437170",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Manglesuki 这个老师已经把视频发出来了，其实你也可以发 https://t.co/9HhEyR6O4u"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser/🏍️凯越525X｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2120744981094961319",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1119,
+          "following_count": 116,
+          "like_count": 891,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 695
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-27T13:55:00.000Z",
+        "description": "",
+        "id": "2081739776336744449",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120579584991343043",
+        "name": "苦茶子",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081753492528799745/Tx-Z9BBE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 7,
+          "like_count": 85,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 9
+        },
+        "url": "",
+        "username": "kkilo52",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-12-15T16:26:30.000Z",
+        "description": "兴趣使然的老鼠",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/babycost",
+                "end": 23,
+                "expanded_url": "http://t.me/babycost",
+                "start": 0,
+                "url": "https://t.co/7SzUBiJ5EI"
+              }
+            ]
+          }
+        },
+        "id": "1013526829",
+        "is_identity_verified": true,
+        "location": "难民营",
+        "most_recent_tweet_id": "2120733819997151679",
+        "name": "callum",
+        "pinned_tweet_id": "2120730038760865912",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1013526829/1790689310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120641217847259136/OwsjmCnQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3184,
+          "following_count": 117,
+          "like_count": 215,
+          "listed_count": 2,
+          "media_count": 469,
+          "tweet_count": 42467
+        },
+        "url": "https://t.co/7SzUBiJ5EI",
+        "username": "TGbabycost",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

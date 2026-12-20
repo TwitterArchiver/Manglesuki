@@ -1,0 +1,551 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1886054681635704832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+          "id": "1557697121477832705",
+          "name": "Publisher & News Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "New York Post",
+          "id": "1065654169002885120",
+          "name": "New York Post"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "New York Post",
+          "id": "1065654169002885120",
+          "name": "New York Post"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1196447117297905665",
+          "name": "News outlets"
+        }
+      }
+    ],
+    "conversation_id": "2117348414912692541",
+    "created_at": "2026-11-02T20:09:35.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T21:09:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117348414912692541"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "17469289",
+          "start": 3,
+          "username": "nypost"
+        }
+      ],
+      "urls": [
+        {
+          "description": "The Brazilian teen who died after injecting himself with butterfly remains suffered in agonizing pain for a week before his death.",
+          "display_url": "trib.al/SRLk7HC",
+          "end": 138,
+          "expanded_url": "https://trib.al/SRLk7HC",
+          "images": [
+            {
+              "height": 682,
+              "url": "https://pbs.twimg.com/news_img/2085405178921201668/1tGYiwQb?format=jpg&name=orig",
+              "width": 1024
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2085405178921201668/1tGYiwQb?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 115,
+          "status": 200,
+          "title": "Teen who died after injecting himself with butterfly remains spent 7 agonizing days in the hospital",
+          "unwound_url": "https://nypost.com/2025/02/19/world-news/teen-who-injected-himself-with-crushed-butterfly-spent-7-agonizing-days-in-the-hospital-before-he-died/?utm_source=twitter&utm_campaign=nypost&utm_medium=social",
+          "url": "https://t.co/sDnifSfyp3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117348414912692541",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1542
+    },
+    "referenced_tweets": [
+      {
+        "id": "1892250492824178727",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nypost: Teen who injected himself with crushed butterfly spent 7 agonizing days in the hospital before he died https://t.co/sDnifSfyp3…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 682,
+        "media_key": "3_1892250491171549184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GkKfy9BWsAARJEG.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886054681635704832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "New York Post",
+              "id": "1065654169002885120",
+              "name": "New York Post"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "New York Post",
+              "id": "1065654169002885120",
+              "name": "New York Post"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196447117297905665",
+              "name": "News outlets"
+            }
+          }
+        ],
+        "conversation_id": "2117348414912692541",
+        "created_at": "2026-11-02T20:09:35.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T21:09:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117348414912692541"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "17469289",
+              "start": 3,
+              "username": "nypost"
+            }
+          ],
+          "urls": [
+            {
+              "description": "The Brazilian teen who died after injecting himself with butterfly remains suffered in agonizing pain for a week before his death.",
+              "display_url": "trib.al/SRLk7HC",
+              "end": 138,
+              "expanded_url": "https://trib.al/SRLk7HC",
+              "images": [
+                {
+                  "height": 682,
+                  "url": "https://pbs.twimg.com/news_img/2085405178921201668/1tGYiwQb?format=jpg&name=orig",
+                  "width": 1024
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2085405178921201668/1tGYiwQb?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 115,
+              "status": 200,
+              "title": "Teen who died after injecting himself with butterfly remains spent 7 agonizing days in the hospital",
+              "unwound_url": "https://nypost.com/2025/02/19/world-news/teen-who-injected-himself-with-crushed-butterfly-spent-7-agonizing-days-in-the-hospital-before-he-died/?utm_source=twitter&utm_campaign=nypost&utm_medium=social",
+              "url": "https://t.co/sDnifSfyp3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117348414912692541",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1542
+        },
+        "referenced_tweets": [
+          {
+            "id": "1892250492824178727",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nypost: Teen who injected himself with crushed butterfly spent 7 agonizing days in the hospital before he died https://t.co/sDnifSfyp3…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1892250491171549184"
+          ]
+        },
+        "author_id": "17469289",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "New York Post",
+              "id": "1065654169002885120",
+              "name": "New York Post"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "New York Post",
+              "id": "1065654169002885120",
+              "name": "New York Post"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196447117297905665",
+              "name": "News outlets"
+            }
+          }
+        ],
+        "conversation_id": "1892250492824178727",
+        "created_at": "2025-02-19T16:30:48.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2025-02-19T17:30:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1892250492824178727"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "The Brazilian teen who died after injecting himself with butterfly remains suffered in agonizing pain for a week before his death.",
+              "display_url": "trib.al/SRLk7HC",
+              "end": 126,
+              "expanded_url": "https://trib.al/SRLk7HC",
+              "images": [
+                {
+                  "height": 682,
+                  "url": "https://pbs.twimg.com/news_img/2085405178921201668/1tGYiwQb?format=jpg&name=orig",
+                  "width": 1024
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2085405178921201668/1tGYiwQb?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 103,
+              "status": 200,
+              "title": "Teen who died after injecting himself with butterfly remains spent 7 agonizing days in the hospital",
+              "unwound_url": "https://nypost.com/2025/02/19/world-news/teen-who-injected-himself-with-crushed-butterfly-spent-7-agonizing-days-in-the-hospital-before-he-died/?utm_source=twitter&utm_campaign=nypost&utm_medium=social",
+              "url": "https://t.co/sDnifSfyp3"
+            },
+            {
+              "display_url": "pic.x.com/3DyZjXk6HY",
+              "end": 150,
+              "expanded_url": "https://x.com/nypost/status/1892250492824178727/photo/1",
+              "media_key": "3_1892250491171549184",
+              "start": 127,
+              "url": "https://t.co/3DyZjXk6HY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1892250492824178727",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_1892250491171549184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5683,
+          "impression_count": 35970227,
+          "like_count": 25494,
+          "quote_count": 7699,
+          "reply_count": 2708,
+          "retweet_count": 1542
+        },
+        "reply_settings": "everyone",
+        "text": "Teen who injected himself with crushed butterfly spent 7 agonizing days in the hospital before he died https://t.co/sDnifSfyp3 https://t.co/3DyZjXk6HY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser/🏍️凯越525X｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2117348414912692541",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 893,
+          "following_count": 110,
+          "like_count": 827,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 643
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2008-11-18T19:46:36.000Z",
+        "description": "Breaking news, features and more from the NY Post. Follow ➡️ @pagesix, @nypmetro, @nypostbiz, @nypostsports, @nypfashion, @nypostopinion, @vrtpod, @_nynext",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 61,
+                "username": "pagesix"
+              },
+              {
+                "end": 80,
+                "start": 71,
+                "username": "nypmetro"
+              },
+              {
+                "end": 92,
+                "start": 82,
+                "username": "nypostbiz"
+              },
+              {
+                "end": 107,
+                "start": 94,
+                "username": "nypostsports"
+              },
+              {
+                "end": 120,
+                "start": 109,
+                "username": "nypfashion"
+              },
+              {
+                "end": 136,
+                "start": 122,
+                "username": "nypostopinion"
+              },
+              {
+                "end": 145,
+                "start": 138,
+                "username": "vrtpod"
+              },
+              {
+                "end": 155,
+                "start": 147,
+                "username": "_nynext"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nypost.com",
+                "end": 23,
+                "expanded_url": "http://www.nypost.com",
+                "start": 0,
+                "url": "https://t.co/PwCuyvBwqh"
+              }
+            ]
+          }
+        },
+        "id": "17469289",
+        "is_identity_verified": false,
+        "location": "New York, NY",
+        "most_recent_tweet_id": "2117348168127885625",
+        "name": "New York Post",
+        "pinned_tweet_id": "2087214961995211145",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/17469289/1444326181",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073490215327715328/4wOfTM9__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4237525,
+          "following_count": 9978,
+          "like_count": 1998,
+          "listed_count": 24148,
+          "media_count": 742558,
+          "tweet_count": 888956
+        },
+        "url": "https://t.co/PwCuyvBwqh",
+        "username": "nypost",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

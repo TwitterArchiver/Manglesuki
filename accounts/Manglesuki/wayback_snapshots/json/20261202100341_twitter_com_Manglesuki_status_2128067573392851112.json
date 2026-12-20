@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1886054681635704832",
+    "conversation_id": "2127987294485512484",
+    "created_at": "2026-12-02T10:03:41.000Z",
+    "display_text_range": [
+      8,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T11:03:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128067573392851112"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2070215749537603584",
+          "start": 0,
+          "username": "_Re1_0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128067573392851112",
+    "in_reply_to_user_id": "2070215749537603584",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127987294485512484",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_Re1_0 仙品"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127987285778124800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYghKW9aUAAq1AA.jpg",
+        "width": 1523
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886054681635704832",
+        "conversation_id": "2127987294485512484",
+        "created_at": "2026-12-02T10:03:41.000Z",
+        "display_text_range": [
+          8,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T11:03:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128067573392851112"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2070215749537603584",
+              "start": 0,
+              "username": "_Re1_0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128067573392851112",
+        "in_reply_to_user_id": "2070215749537603584",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127987294485512484",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_Re1_0 仙品"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127987285778124800"
+          ]
+        },
+        "author_id": "2070215749537603584",
+        "conversation_id": "2127987294485512484",
+        "created_at": "2026-12-02T04:44:41.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T05:44:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127987294485512484"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1j7Fl1MGdY",
+              "end": 26,
+              "expanded_url": "https://x.com/_Re1_0/status/2127987294485512484/photo/1",
+              "media_key": "3_2127987285778124800",
+              "start": 3,
+              "url": "https://t.co/1j7Fl1MGdY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127987294485512484",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127987285778124800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 259,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "年末 https://t.co/1j7Fl1MGdY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2128067573392851112",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1437,
+          "following_count": 135,
+          "like_count": 1013,
+          "listed_count": 1,
+          "media_count": 126,
+          "tweet_count": 857
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-25T18:43:28.000Z",
+        "description": "20↑｜れい/BeIn\n🌈🕒/CR FA ｜🗝️💸/🥂✨中心\n壁打ち、中国語使用｜鍵@sayonara_i_0",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 42,
+                "username": "sayonara_i_0"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/x7tb8qeqs64zi?…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/x7tb8qeqs64zi?t=dmlNSx&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/iFUy7wgajZ"
+              }
+            ]
+          }
+        },
+        "id": "2070215749537603584",
+        "is_identity_verified": false,
+        "location": "🚫ai/無断転載",
+        "most_recent_tweet_id": "2128024831966978279",
+        "name": "_φ(･_･",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070215749537603584/1785205878",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070216855407738880/u6bwVgh1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 66,
+          "following_count": 130,
+          "like_count": 5541,
+          "listed_count": 1,
+          "media_count": 112,
+          "tweet_count": 1598
+        },
+        "url": "https://t.co/iFUy7wgajZ",
+        "username": "_Re1_0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

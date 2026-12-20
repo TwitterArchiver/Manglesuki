@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118018509129293824",
+        "3_2118018527743586306"
+      ]
+    },
+    "author_id": "1886054681635704832",
+    "conversation_id": "2118018542880829899",
+    "created_at": "2026-11-04T16:32:26.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T17:32:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118018542880829899"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/mGbBZpPDue",
+          "end": 29,
+          "expanded_url": "https://x.com/Manglesuki/status/2118018542880829899/photo/1",
+          "media_key": "3_2118018509129293824",
+          "start": 6,
+          "url": "https://t.co/mGbBZpPDue"
+        },
+        {
+          "display_url": "pic.x.com/mGbBZpPDue",
+          "end": 29,
+          "expanded_url": "https://x.com/Manglesuki/status/2118018542880829899/photo/1",
+          "media_key": "3_2118018527743586306",
+          "start": 6,
+          "url": "https://t.co/mGbBZpPDue"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118018542880829899",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2118018509129293824"
+      },
+      {
+        "media_key": "3_2118018527743586306"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "普攻骗大招 https://t.co/mGbBZpPDue"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2780,
+        "media_key": "3_2118018509129293824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWS2nMBaoAAYZUr.jpg",
+        "width": 1264
+      },
+      {
+        "height": 869,
+        "media_key": "3_2118018527743586306",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWS2oRXaMAILeTB.jpg",
+        "width": 831
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118018509129293824",
+            "3_2118018527743586306"
+          ]
+        },
+        "author_id": "1886054681635704832",
+        "conversation_id": "2118018542880829899",
+        "created_at": "2026-11-04T16:32:26.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T17:32:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118018542880829899"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mGbBZpPDue",
+              "end": 29,
+              "expanded_url": "https://x.com/Manglesuki/status/2118018542880829899/photo/1",
+              "media_key": "3_2118018509129293824",
+              "start": 6,
+              "url": "https://t.co/mGbBZpPDue"
+            },
+            {
+              "display_url": "pic.x.com/mGbBZpPDue",
+              "end": 29,
+              "expanded_url": "https://x.com/Manglesuki/status/2118018542880829899/photo/1",
+              "media_key": "3_2118018527743586306",
+              "start": 6,
+              "url": "https://t.co/mGbBZpPDue"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118018542880829899",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118018509129293824"
+          },
+          {
+            "media_key": "3_2118018527743586306"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "普攻骗大招 https://t.co/mGbBZpPDue"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser/🏍️凯越525X｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2118018542880829899",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 891,
+          "following_count": 112,
+          "like_count": 826,
+          "listed_count": 0,
+          "media_count": 141,
+          "tweet_count": 650
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

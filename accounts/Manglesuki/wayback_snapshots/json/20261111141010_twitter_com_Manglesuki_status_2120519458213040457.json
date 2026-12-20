@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1886054681635704832",
+    "conversation_id": "2120468449516491114",
+    "created_at": "2026-11-11T14:10:10.000Z",
+    "display_text_range": [
+      10,
+      142
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T15:10:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120519458213040457"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1948646694197100549",
+          "start": 0,
+          "username": "Myth0828"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120519458213040457",
+    "in_reply_to_user_id": "1948646694197100549",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120518074881429794",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Myth0828 我不需要掉到你的自证陷阱里面去证明我为了他能过好都做了些什么，确实我是个失败的姐姐，听到你的经历我为此感到很抱歉，但还请不要代入，x上有很多骂他的我并没有为他发声什么的，我只是觉得作为一个up做这种采访视频还是用我弟弟的遗言收费至少要征得死者同意，这是最基本的尊重"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886054681635704832",
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-11T14:10:10.000Z",
+        "display_text_range": [
+          10,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T15:10:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120519458213040457"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1948646694197100549",
+              "start": 0,
+              "username": "Myth0828"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120519458213040457",
+        "in_reply_to_user_id": "1948646694197100549",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120518074881429794",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Myth0828 我不需要掉到你的自证陷阱里面去证明我为了他能过好都做了些什么，确实我是个失败的姐姐，听到你的经历我为此感到很抱歉，但还请不要代入，x上有很多骂他的我并没有为他发声什么的，我只是觉得作为一个up做这种采访视频还是用我弟弟的遗言收费至少要征得死者同意，这是最基本的尊重"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948646694197100549",
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-11T14:04:41.000Z",
+        "display_text_range": [
+          12,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T15:04:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120518074881429794"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1886054681635704832",
+              "start": 0,
+              "username": "Manglesuki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120518074881429794",
+        "in_reply_to_user_id": "1886054681635704832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 78,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120517233680253364",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Manglesuki 首先我的亲戚里还真有倒毒品的🤣现在在泰国不知道死活，他给他们整个家包括我们家都祸害了我巴不得他死或者再也别回来了。然后你的这位好友我不知道他是主动还是被动接触到这种东西的，但是如果是我的至亲好友我会想尽办法让他远离这种祸害自己的东西，做有实际意义的事而不是等他死了再在网上为他发声"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser/🏍️凯越525X｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2120519458213040457",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 906,
+          "following_count": 113,
+          "like_count": 850,
+          "listed_count": 0,
+          "media_count": 142,
+          "tweet_count": 673
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-25T07:29:23.000Z",
+        "description": "梦限大团推 ｜",
+        "id": "1948646694197100549",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120518885829197969",
+        "name": "Myth",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115343969018429441/KpxeRL7S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 223,
+          "like_count": 1374,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 410
+        },
+        "url": "",
+        "username": "Myth0828",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

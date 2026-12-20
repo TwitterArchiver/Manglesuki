@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1886054681635704832",
+    "conversation_id": "2134000119427301750",
+    "created_at": "2026-12-18T18:57:30.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T19:57:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2134000119427301750"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Leonarcowo/sta…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/Leonarcowo/status/2133696954060451894",
+          "start": 7,
+          "url": "https://t.co/dgHz6Pv7Fq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134000119427301750",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133696954060451894",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "蘑菇地的小曲 https://t.co/dgHz6Pv7Fq"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 76360,
+        "height": 360,
+        "media_key": "13_2133276973719822336",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133276973719822336/img/VcJhXMuYGo4E3yE_.jpg",
+        "public_metrics": {
+          "view_count": 157439
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133276973719822336/vid/avc1/360x360/WPyyb8utyXtprpqc.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133276973719822336/pl/hyNWdi01UO3aaqil.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 360
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886054681635704832",
+        "conversation_id": "2134000119427301750",
+        "created_at": "2026-12-18T18:57:30.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T19:57:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134000119427301750"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Leonarcowo/sta…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/Leonarcowo/status/2133696954060451894",
+              "start": 7,
+              "url": "https://t.co/dgHz6Pv7Fq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134000119427301750",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133696954060451894",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "蘑菇地的小曲 https://t.co/dgHz6Pv7Fq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133276973719822336"
+          ],
+          "media_source_tweet_id": [
+            "2133277132155650456"
+          ]
+        },
+        "author_id": "1100954349910528001",
+        "conversation_id": "2133696954060451894",
+        "created_at": "2026-12-17T22:52:50.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T23:52:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133696954060451894"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ygq2mfvc2a",
+              "end": 26,
+              "expanded_url": "https://x.com/El_Redstoniano/status/2133277132155650456/video/1",
+              "media_key": "13_2133276973719822336",
+              "start": 3,
+              "url": "https://t.co/Ygq2mfvc2a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133696954060451894",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "13_2133276973719822336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 116,
+          "impression_count": 9009,
+          "like_count": 708,
+          "quote_count": 3,
+          "reply_count": 2,
+          "retweet_count": 112
+        },
+        "reply_settings": "everyone",
+        "text": "eu https://t.co/Ygq2mfvc2a"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "description": "我是Onyxx/玄鸮｜ENTP｜女生｜泛性恋｜前药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser｜请找我玩！交朋友可以私信我！会回和我互动多的！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 33,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2134000119427301750",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2052061938461638924",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1506,
+          "following_count": 142,
+          "like_count": 1114,
+          "listed_count": 2,
+          "media_count": 136,
+          "tweet_count": 906
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-02-28T03:02:26.000Z",
+        "description": "🫩",
+        "id": "1100954349910528001",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133981047377604771",
+        "name": "Lecòwó",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1100954349910528001/1778212054",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111806832905760768/Mo3Q_X1A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 274,
+          "like_count": 5203,
+          "listed_count": 0,
+          "media_count": 201,
+          "tweet_count": 4292
+        },
+        "url": "",
+        "username": "Leonarcowo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

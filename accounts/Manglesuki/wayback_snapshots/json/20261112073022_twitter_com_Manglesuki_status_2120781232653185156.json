@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1886054681635704832",
+    "conversation_id": "2120468449516491114",
+    "created_at": "2026-11-12T07:30:22.000Z",
+    "display_text_range": [
+      31,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T08:30:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120781232653185156"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "911999514",
+          "start": 0,
+          "username": "randnobody666"
+        },
+        {
+          "end": 30,
+          "id": "2080330358692982789",
+          "start": 15,
+          "username": "muchbetterc747"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120781232653185156",
+    "in_reply_to_user_id": "911999514",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120773283595628752",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@randnobody666 @muchbetterc747 博眼球，那么多博眼球的方式我偏偏选择了最小众的是吗，我怎么不搞黄推怎么不擦边，我只是药圈的，发了点药圈的内容，没想到帖子爆了，这就叫博眼球是吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886054681635704832",
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-12T07:30:22.000Z",
+        "display_text_range": [
+          31,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T08:30:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120781232653185156"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "911999514",
+              "start": 0,
+              "username": "randnobody666"
+            },
+            {
+              "end": 30,
+              "id": "2080330358692982789",
+              "start": 15,
+              "username": "muchbetterc747"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120781232653185156",
+        "in_reply_to_user_id": "911999514",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120773283595628752",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@randnobody666 @muchbetterc747 博眼球，那么多博眼球的方式我偏偏选择了最小众的是吗，我怎么不搞黄推怎么不擦边，我只是药圈的，发了点药圈的内容，没想到帖子爆了，这就叫博眼球是吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "911999514",
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-12T06:58:47.000Z",
+        "display_text_range": [
+          28,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T07:58:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120773283595628752"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2080330358692982789",
+              "start": 0,
+              "username": "muchbetterc747"
+            },
+            {
+              "end": 27,
+              "id": "1886054681635704832",
+              "start": 16,
+              "username": "Manglesuki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120773283595628752",
+        "in_reply_to_user_id": "2080330358692982789",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120756023376183697",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@muchbetterc747 @Manglesuki 别跟他计较…素质一般 靠这个博眼球"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser/🏍️凯越525X｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2120781232653185156",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1139,
+          "following_count": 117,
+          "like_count": 896,
+          "listed_count": 0,
+          "media_count": 142,
+          "tweet_count": 753
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-10-29T08:19:24.000Z",
+        "description": "AI/Robotics Investment Analyst / Media Founder · Game Writer · Indie Dev",
+        "id": "911999514",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120775522091430355",
+        "name": "一个普通人",
+        "pinned_tweet_id": "2109091348297212304",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1714392895405674496/0kCf3hsS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 297,
+          "following_count": 632,
+          "like_count": 351,
+          "listed_count": 4,
+          "media_count": 92,
+          "tweet_count": 1712
+        },
+        "url": "",
+        "username": "randnobody666",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-23T16:33:45.000Z",
+        "description": "",
+        "id": "2080330358692982789",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120756023376183697",
+        "name": "muchbetter",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080330861405433856/M54nvdsp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 57,
+          "like_count": 122,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 196
+        },
+        "url": "",
+        "username": "muchbetterc747",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

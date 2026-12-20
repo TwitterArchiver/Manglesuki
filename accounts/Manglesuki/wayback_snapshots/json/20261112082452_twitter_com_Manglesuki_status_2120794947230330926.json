@@ -1,0 +1,446 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120794937918939136"
+      ]
+    },
+    "author_id": "1886054681635704832",
+    "conversation_id": "2120468449516491114",
+    "created_at": "2026-11-12T08:24:52.000Z",
+    "display_text_range": [
+      21,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T09:24:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120794947230330926"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2096651458959867904",
+          "start": 0,
+          "username": "luxciovo"
+        },
+        {
+          "end": 21,
+          "id": "895585414081150976",
+          "start": 10,
+          "username": "Jayc1world"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2cNmL7oJSR",
+          "end": 45,
+          "expanded_url": "https://x.com/Manglesuki/status/2120794947230330926/photo/1",
+          "media_key": "3_2120794937918939136",
+          "start": 22,
+          "url": "https://t.co/2cNmL7oJSR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120794947230330926",
+    "in_reply_to_user_id": "2096651458959867904",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2120794937918939136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120793906657030208",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@luxciovo @Jayc1world https://t.co/2cNmL7oJSR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 683,
+        "media_key": "3_2120794937918939136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6TwnQa4AAUiNr.jpg",
+        "width": 1549
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120794937918939136"
+          ]
+        },
+        "author_id": "1886054681635704832",
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-12T08:24:52.000Z",
+        "display_text_range": [
+          21,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T09:24:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120794947230330926"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2096651458959867904",
+              "start": 0,
+              "username": "luxciovo"
+            },
+            {
+              "end": 21,
+              "id": "895585414081150976",
+              "start": 10,
+              "username": "Jayc1world"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2cNmL7oJSR",
+              "end": 45,
+              "expanded_url": "https://x.com/Manglesuki/status/2120794947230330926/photo/1",
+              "media_key": "3_2120794937918939136",
+              "start": 22,
+              "url": "https://t.co/2cNmL7oJSR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120794947230330926",
+        "in_reply_to_user_id": "2096651458959867904",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2120794937918939136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120793906657030208",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@luxciovo @Jayc1world https://t.co/2cNmL7oJSR"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2096651458959867904",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781972125179518977",
+              "name": "Auto Manufacturer - Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+              "id": "1557696420500541440",
+              "name": "Automotive, Aircraft & Boat Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026490686",
+              "name": "BMW"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Car culture",
+              "id": "847528391163092993",
+              "name": "Automotive"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Luxury",
+              "id": "847528646185070592",
+              "name": "Luxury Cars"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026490686",
+              "name": "BMW"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Car culture",
+              "id": "847528391163092993",
+              "name": "Automotive"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196845866138533888",
+              "name": "Automobile Brands"
+            }
+          }
+        ],
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-12T08:20:44.000Z",
+        "display_text_range": [
+          24,
+          187
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T09:20:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120793906657030208"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "895585414081150976",
+              "start": 0,
+              "username": "Jayc1world"
+            },
+            {
+              "end": 23,
+              "id": "1886054681635704832",
+              "start": 12,
+              "username": "Manglesuki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120793906657030208",
+        "in_reply_to_user_id": "895585414081150976",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120777249670725916",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jayc1world @Manglesuki 很高兴在 X 上认识大家，我是 Jayc。\n\n我是一个温和自由主义者，喜欢独立思考。\n\n主要聊和分享相关话题，简称 BMW：\n1. 搞事业（Business）B\n2. 搞钱（Money）        M\n3. 搞女人（Women）  W\n\nBMW 逻辑是 事业搞好就有钱，有钱就好搞女人。\n\n有想法欢迎交流，思想碰撞出真知。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser/🏍️凯越525X｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2120794947230330926",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1147,
+          "following_count": 118,
+          "like_count": 900,
+          "listed_count": 0,
+          "media_count": 145,
+          "tweet_count": 764
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-06T17:27:52.000Z",
+        "description": "",
+        "id": "2096651458959867904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120793906657030208",
+        "name": "luxcio",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097251035953958912/Y0Zlno3w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 117,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 50
+        },
+        "url": "",
+        "username": "luxciovo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-08-10T09:59:36.000Z",
+        "description": "一个既理性又感性的人，理性在前，感性在后。\n我就是骂人、打假博主。\n本来想好好和你们交流的，结果发现X上一群傻逼。\n新闻热点会转，但不评价好坏，也不参与对线。\n看到鼓吹暴力推翻、报复社会的，还是会喷和骂。",
+        "id": "895585414081150976",
+        "is_identity_verified": false,
+        "location": "Hong Kong ",
+        "most_recent_tweet_id": "2120793469497073845",
+        "name": "Jayc看世界",
+        "pinned_tweet_id": "2110345131761016859",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/895585414081150976/1788947852",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098217979741634560/4RmpUXsK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4471,
+          "following_count": 2979,
+          "like_count": 6378,
+          "listed_count": 4,
+          "media_count": 159,
+          "tweet_count": 5019
+        },
+        "url": "",
+        "username": "Jayc1world",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

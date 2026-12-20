@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120802650514161664"
+      ]
+    },
+    "author_id": "1886054681635704832",
+    "conversation_id": "2120468449516491114",
+    "created_at": "2026-11-12T08:55:32.000Z",
+    "display_text_range": [
+      22,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T09:55:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120802664351240386"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "895585414081150976",
+          "start": 0,
+          "username": "Jayc1world"
+        },
+        {
+          "end": 21,
+          "id": "2096651458959867904",
+          "start": 12,
+          "username": "luxciovo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hEaJHoP6Hc",
+          "end": 49,
+          "expanded_url": "https://x.com/Manglesuki/status/2120802664351240386/photo/1",
+          "media_key": "3_2120802650514161664",
+          "start": 26,
+          "url": "https://t.co/hEaJHoP6Hc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120802664351240386",
+    "in_reply_to_user_id": "895585414081150976",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2120802650514161664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120800516724928884",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Jayc1world @luxciovo 笑拉了 https://t.co/hEaJHoP6Hc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2289,
+        "media_key": "3_2120802650514161664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6axi6agAAwbPG.jpg",
+        "width": 1862
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120802650514161664"
+          ]
+        },
+        "author_id": "1886054681635704832",
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-12T08:55:32.000Z",
+        "display_text_range": [
+          22,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T09:55:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120802664351240386"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "895585414081150976",
+              "start": 0,
+              "username": "Jayc1world"
+            },
+            {
+              "end": 21,
+              "id": "2096651458959867904",
+              "start": 12,
+              "username": "luxciovo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hEaJHoP6Hc",
+              "end": 49,
+              "expanded_url": "https://x.com/Manglesuki/status/2120802664351240386/photo/1",
+              "media_key": "3_2120802650514161664",
+              "start": 26,
+              "url": "https://t.co/hEaJHoP6Hc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120802664351240386",
+        "in_reply_to_user_id": "895585414081150976",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120802650514161664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120800516724928884",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jayc1world @luxciovo 笑拉了 https://t.co/hEaJHoP6Hc"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "895585414081150976",
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-12T08:47:00.000Z",
+        "display_text_range": [
+          22,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T09:47:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120800516724928884"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1886054681635704832",
+              "start": 0,
+              "username": "Manglesuki"
+            },
+            {
+              "end": 21,
+              "id": "2096651458959867904",
+              "start": 12,
+              "username": "luxciovo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120800516724928884",
+        "in_reply_to_user_id": "1886054681635704832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120799738039812266",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Manglesuki @luxciovo 都打瓦了，还有啥好说的？这种人，哼，我操，就是舔狗，还舔不到的那种。只能在网上看看别人分享的，自己耷拉个舌头，满口水滴在手机上，然后叫着妈妈踩我，妈妈用高跟鞋踩我，踩他那金针菇废物一般的屌。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser/🏍️凯越525X｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2120802664351240386",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1149,
+          "following_count": 118,
+          "like_count": 901,
+          "listed_count": 0,
+          "media_count": 149,
+          "tweet_count": 774
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-08-10T09:59:36.000Z",
+        "description": "一个既理性又感性的人，理性在前，感性在后。\n我就是骂人、打假博主。\n本来想好好和你们交流的，结果发现X上一群傻逼。\n新闻热点会转，但不评价好坏，也不参与对线。\n看到鼓吹暴力推翻、报复社会的，还是会喷和骂。",
+        "id": "895585414081150976",
+        "is_identity_verified": false,
+        "location": "Hong Kong ",
+        "most_recent_tweet_id": "2120800516724928884",
+        "name": "Jayc看世界",
+        "pinned_tweet_id": "2110345131761016859",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/895585414081150976/1788947852",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098217979741634560/4RmpUXsK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4473,
+          "following_count": 2979,
+          "like_count": 6378,
+          "listed_count": 4,
+          "media_count": 159,
+          "tweet_count": 5027
+        },
+        "url": "",
+        "username": "Jayc1world",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-06T17:27:52.000Z",
+        "description": "",
+        "id": "2096651458959867904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120801603733344428",
+        "name": "luxcio",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097251035953958912/Y0Zlno3w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 117,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 52
+        },
+        "url": "",
+        "username": "luxciovo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

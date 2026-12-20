@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120774396910710784"
+      ]
+    },
+    "author_id": "1886054681635704832",
+    "conversation_id": "2120757779753484720",
+    "created_at": "2026-11-12T07:03:16.000Z",
+    "display_text_range": [
+      12,
+      108
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T08:03:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120774413436248464"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "997784736591314944",
+          "start": 0,
+          "username": "takuhs0203"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/CxjnXueObK",
+          "end": 132,
+          "expanded_url": "https://x.com/Manglesuki/status/2120774413436248464/photo/1",
+          "media_key": "3_2120774396910710784",
+          "start": 109,
+          "url": "https://t.co/CxjnXueObK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120774413436248464",
+    "in_reply_to_user_id": "997784736591314944",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120774396910710784"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120773165140050032",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@takuhs0203 首先你看看你的语气。如果你是用陈述句说，我认为他买的rc价钱虚高，在药圈捞钱有时候还跑路不管自己的生意，他确实好似。你如果是这样说我啥都不会说，真的，我会认同你的观点，但是你读一遍你是怎么说的 https://t.co/CxjnXueObK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2780,
+        "media_key": "3_2120774396910710784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6BE-CbMAACyR8.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120774396910710784"
+          ]
+        },
+        "author_id": "1886054681635704832",
+        "conversation_id": "2120757779753484720",
+        "created_at": "2026-11-12T07:03:16.000Z",
+        "display_text_range": [
+          12,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T08:03:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120774413436248464"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "997784736591314944",
+              "start": 0,
+              "username": "takuhs0203"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CxjnXueObK",
+              "end": 132,
+              "expanded_url": "https://x.com/Manglesuki/status/2120774413436248464/photo/1",
+              "media_key": "3_2120774396910710784",
+              "start": 109,
+              "url": "https://t.co/CxjnXueObK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120774413436248464",
+        "in_reply_to_user_id": "997784736591314944",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120774396910710784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120773165140050032",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@takuhs0203 首先你看看你的语气。如果你是用陈述句说，我认为他买的rc价钱虚高，在药圈捞钱有时候还跑路不管自己的生意，他确实好似。你如果是这样说我啥都不会说，真的，我会认同你的观点，但是你读一遍你是怎么说的 https://t.co/CxjnXueObK"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "997784736591314944",
+        "conversation_id": "2120757779753484720",
+        "created_at": "2026-11-12T06:58:19.000Z",
+        "display_text_range": [
+          12,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T07:58:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120773165140050032"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1886054681635704832",
+              "start": 0,
+              "username": "Manglesuki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120773165140050032",
+        "in_reply_to_user_id": "1886054681635704832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120772418616566239",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Manglesuki 我在你评论下面说沐雨卖rc虚高我怎么知道你觉得我是在发泄情绪？后面你说不予回复我也懒得吵想着互不打扰才单开帖子 我又怎么知道后面把我帖子推给你啊？绕了一万遍还是回到我已经回复过你的问题 提点新问题行吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser/🏍️凯越525X｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2120774413436248464",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1133,
+          "following_count": 116,
+          "like_count": 896,
+          "listed_count": 0,
+          "media_count": 142,
+          "tweet_count": 745
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-05-19T10:23:13.000Z",
+        "description": "",
+        "id": "997784736591314944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120774132615033135",
+        "name": "驴你妈",
+        "pinned_tweet_id": "1596516169850433536",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/997784736591314944/1794074815",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119567174780284928/eXCyeeMl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63,
+          "following_count": 472,
+          "like_count": 6930,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 781
+        },
+        "url": "",
+        "username": "takuhs0203",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

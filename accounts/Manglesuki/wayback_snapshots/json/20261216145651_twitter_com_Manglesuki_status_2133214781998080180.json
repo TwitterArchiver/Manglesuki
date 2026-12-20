@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2132952653940281344"
+      ],
+      "media_source_tweet_id": [
+        "2132952669190815868"
+      ]
+    },
+    "author_id": "1886054681635704832",
+    "conversation_id": "2133214781998080180",
+    "created_at": "2026-12-16T14:56:51.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T15:56:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133214781998080180"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "831050762331500544",
+          "start": 3,
+          "username": "Nicoyeso"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1RXwbZC2Ii",
+          "end": 37,
+          "expanded_url": "https://x.com/Nicoyeso/status/2132952669190815868/video/1",
+          "media_key": "13_2132952653940281344",
+          "start": 14,
+          "url": "https://t.co/1RXwbZC2Ii"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133214781998080180",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2132952653940281344"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1920
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132952669190815868",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Nicoyeso: https://t.co/1RXwbZC2Ii"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 21600,
+        "height": 360,
+        "media_key": "13_2132952653940281344",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132952653940281344/img/5BEhMCkQA64w54Z8.jpg",
+        "public_metrics": {
+          "view_count": 38659
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132952653940281344/vid/avc1/360x360/nh9uGTk_wF08CuEb.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2132952653940281344/pl/AfVXjQovoSg_sbiX.m3u8?v=cfc"
+          }
+        ],
+        "width": 360
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132952653940281344"
+          ],
+          "media_source_tweet_id": [
+            "2132952669190815868"
+          ]
+        },
+        "author_id": "1886054681635704832",
+        "conversation_id": "2133214781998080180",
+        "created_at": "2026-12-16T14:56:51.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T15:56:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133214781998080180"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "831050762331500544",
+              "start": 3,
+              "username": "Nicoyeso"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1RXwbZC2Ii",
+              "end": 37,
+              "expanded_url": "https://x.com/Nicoyeso/status/2132952669190815868/video/1",
+              "media_key": "13_2132952653940281344",
+              "start": 14,
+              "url": "https://t.co/1RXwbZC2Ii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133214781998080180",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2132952653940281344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1920
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132952669190815868",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Nicoyeso: https://t.co/1RXwbZC2Ii"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132952653940281344"
+          ]
+        },
+        "author_id": "831050762331500544",
+        "conversation_id": "2132952669190815868",
+        "created_at": "2026-12-15T21:35:19.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T22:35:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132952669190815868"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1RXwbZC2Ii",
+              "end": 23,
+              "expanded_url": "https://x.com/Nicoyeso/status/2132952669190815868/video/1",
+              "media_key": "13_2132952653940281344",
+              "start": 0,
+              "url": "https://t.co/1RXwbZC2Ii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132952669190815868",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2132952653940281344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1883,
+          "impression_count": 123667,
+          "like_count": 11477,
+          "quote_count": 66,
+          "reply_count": 30,
+          "retweet_count": 1920
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/1RXwbZC2Ii"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "description": "我是Onyxx/玄鸮｜ENTP｜女生｜泛性恋｜前药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser｜请找我玩！交朋友可以私信我！会回和我互动多的！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 33,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2133214781998080180",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2052061938461638924",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1506,
+          "following_count": 140,
+          "like_count": 1101,
+          "listed_count": 2,
+          "media_count": 135,
+          "tweet_count": 901
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-02-13T08:01:56.000Z",
+        "description": "No me soporto",
+        "id": "831050762331500544",
+        "is_identity_verified": false,
+        "location": "Buenos Aires, Argentina",
+        "most_recent_tweet_id": "2133067387008115143",
+        "name": "Nicoyeso🇦🇷",
+        "pinned_tweet_id": "2119812910591451612",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/831050762331500544/1796710526",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130183777485791232/pLvXSxrn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10356,
+          "following_count": 199,
+          "like_count": 16214,
+          "listed_count": 6,
+          "media_count": 1345,
+          "tweet_count": 10330
+        },
+        "url": "",
+        "username": "Nicoyeso",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

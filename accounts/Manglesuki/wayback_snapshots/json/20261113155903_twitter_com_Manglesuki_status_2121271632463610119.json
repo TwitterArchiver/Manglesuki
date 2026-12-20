@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121271601551560704",
+        "3_2121271612075085824",
+        "3_2121271622938320896"
+      ]
+    },
+    "author_id": "1886054681635704832",
+    "conversation_id": "2120468449516491114",
+    "created_at": "2026-11-13T15:59:03.000Z",
+    "display_text_range": [
+      17,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T16:59:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121271632463610119"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1189372274555514880",
+          "start": 0,
+          "username": "7OfpmnJ4tFKzlYN"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nszBaMuUAv",
+          "end": 88,
+          "expanded_url": "https://x.com/Manglesuki/status/2121271632463610119/photo/1",
+          "media_key": "3_2121271601551560704",
+          "start": 65,
+          "url": "https://t.co/nszBaMuUAv"
+        },
+        {
+          "display_url": "pic.x.com/nszBaMuUAv",
+          "end": 88,
+          "expanded_url": "https://x.com/Manglesuki/status/2121271632463610119/photo/2",
+          "media_key": "3_2121271612075085824",
+          "start": 65,
+          "url": "https://t.co/nszBaMuUAv"
+        },
+        {
+          "display_url": "pic.x.com/nszBaMuUAv",
+          "end": 88,
+          "expanded_url": "https://x.com/Manglesuki/status/2121271632463610119/photo/3",
+          "media_key": "3_2121271622938320896",
+          "start": 65,
+          "url": "https://t.co/nszBaMuUAv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121271632463610119",
+    "in_reply_to_user_id": "1189372274555514880",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121271601551560704"
+      },
+      {
+        "media_key": "3_2121271612075085824"
+      },
+      {
+        "media_key": "3_2121271622938320896"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121215231926173900",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@7OfpmnJ4tFKzlYN 不了解全貌别随便评价，我只是没放这些截图而已，你就是最容易被舆论带节奏的那批人，说话带点脑子吧 https://t.co/nszBaMuUAv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2780,
+        "media_key": "3_2121271601551560704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBFSFqa0AA-bWn.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2780,
+        "media_key": "3_2121271612075085824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBFSs3bEAAO2ZS.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2780,
+        "media_key": "3_2121271622938320896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBFTVVa4AAocFL.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121271601551560704",
+            "3_2121271612075085824",
+            "3_2121271622938320896"
+          ]
+        },
+        "author_id": "1886054681635704832",
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-13T15:59:03.000Z",
+        "display_text_range": [
+          17,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T16:59:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121271632463610119"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1189372274555514880",
+              "start": 0,
+              "username": "7OfpmnJ4tFKzlYN"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nszBaMuUAv",
+              "end": 88,
+              "expanded_url": "https://x.com/Manglesuki/status/2121271632463610119/photo/1",
+              "media_key": "3_2121271601551560704",
+              "start": 65,
+              "url": "https://t.co/nszBaMuUAv"
+            },
+            {
+              "display_url": "pic.x.com/nszBaMuUAv",
+              "end": 88,
+              "expanded_url": "https://x.com/Manglesuki/status/2121271632463610119/photo/2",
+              "media_key": "3_2121271612075085824",
+              "start": 65,
+              "url": "https://t.co/nszBaMuUAv"
+            },
+            {
+              "display_url": "pic.x.com/nszBaMuUAv",
+              "end": 88,
+              "expanded_url": "https://x.com/Manglesuki/status/2121271632463610119/photo/3",
+              "media_key": "3_2121271622938320896",
+              "start": 65,
+              "url": "https://t.co/nszBaMuUAv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121271632463610119",
+        "in_reply_to_user_id": "1189372274555514880",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121271601551560704"
+          },
+          {
+            "media_key": "3_2121271612075085824"
+          },
+          {
+            "media_key": "3_2121271622938320896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121215231926173900",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@7OfpmnJ4tFKzlYN 不了解全貌别随便评价，我只是没放这些截图而已，你就是最容易被舆论带节奏的那批人，说话带点脑子吧 https://t.co/nszBaMuUAv"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1189372274555514880",
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-13T12:14:56.000Z",
+        "display_text_range": [
+          12,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:14:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121215231926173900"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1886054681635704832",
+              "start": 0,
+              "username": "Manglesuki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121215231926173900",
+        "in_reply_to_user_id": "1886054681635704832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120468449516491114",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Manglesuki 你老弟说自己焦虑，写遗书，想自杀。你的回答是，老姐也倒霉也焦虑……要不下次你直接回多喝热水吧，起码他能听进去的话，喝了热水身体也能舒服些"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2121271632463610119",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1341,
+          "following_count": 126,
+          "like_count": 919,
+          "listed_count": 1,
+          "media_count": 113,
+          "tweet_count": 747
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-10-30T02:43:51.000Z",
+        "description": "just a loser",
+        "id": "1189372274555514880",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121244547665813852",
+        "name": "信",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1442034201503563782/pLsCcShZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 237,
+          "like_count": 1516,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 350
+        },
+        "url": "",
+        "username": "7OfpmnJ4tFKzlYN",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

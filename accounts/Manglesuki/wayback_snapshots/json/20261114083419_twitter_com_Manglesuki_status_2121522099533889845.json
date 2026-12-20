@@ -1,0 +1,462 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121521967438364672",
+        "3_2121521991396319232",
+        "3_2121522018323779584",
+        "3_2121522049802018816",
+        "3_2121522075118813184"
+      ]
+    },
+    "author_id": "1886054681635704832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2121522099533889845",
+    "created_at": "2026-11-14T08:34:19.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T09:34:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121522099533889845"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/a5UnYzgnGG",
+          "end": 65,
+          "expanded_url": "https://x.com/Manglesuki/status/2121522099533889845/photo/1",
+          "media_key": "3_2121521967438364672",
+          "start": 42,
+          "url": "https://t.co/a5UnYzgnGG"
+        },
+        {
+          "display_url": "pic.x.com/a5UnYzgnGG",
+          "end": 65,
+          "expanded_url": "https://x.com/Manglesuki/status/2121522099533889845/photo/2",
+          "media_key": "3_2121521991396319232",
+          "start": 42,
+          "url": "https://t.co/a5UnYzgnGG"
+        },
+        {
+          "display_url": "pic.x.com/a5UnYzgnGG",
+          "end": 65,
+          "expanded_url": "https://x.com/Manglesuki/status/2121522099533889845/photo/3",
+          "media_key": "3_2121522018323779584",
+          "start": 42,
+          "url": "https://t.co/a5UnYzgnGG"
+        },
+        {
+          "display_url": "pic.x.com/a5UnYzgnGG",
+          "end": 65,
+          "expanded_url": "https://x.com/Manglesuki/status/2121522099533889845/photo/4",
+          "media_key": "3_2121522049802018816",
+          "start": 42,
+          "url": "https://t.co/a5UnYzgnGG"
+        },
+        {
+          "display_url": "pic.x.com/a5UnYzgnGG",
+          "end": 65,
+          "expanded_url": "https://x.com/Manglesuki/status/2121522099533889845/photo/5",
+          "media_key": "3_2121522075118813184",
+          "start": 42,
+          "url": "https://t.co/a5UnYzgnGG"
+        },
+        {
+          "display_url": "x.com/HandleMarke/st…",
+          "end": 89,
+          "expanded_url": "https://twitter.com/HandleMarke/status/2121518526703759709",
+          "start": 66,
+          "url": "https://t.co/I0Z7eNZPGj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121522099533889845",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121521967438364672"
+      },
+      {
+        "media_key": "3_2121521991396319232"
+      },
+      {
+        "media_key": "3_2121522018323779584"
+      },
+      {
+        "media_key": "3_2121522049802018816"
+      },
+      {
+        "media_key": "3_2121522075118813184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121518526703759709",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "如果你有一个嗑药磕到神志不清的弟弟给你发消息发胡话，你还会不会有耐心的回他，引导他 https://t.co/a5UnYzgnGG https://t.co/I0Z7eNZPGj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2780,
+        "media_key": "3_2121521967438364672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEo_TRaAAAa2ff.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2780,
+        "media_key": "3_2121521991396319232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEpAshbYAAhu-m.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2780,
+        "media_key": "3_2121522018323779584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEpCQ1b0AAGZG8.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2780,
+        "media_key": "3_2121522049802018816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEpEGGboAAPcjF.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2780,
+        "media_key": "3_2121522075118813184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEpFkabQAAuwA7.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121521967438364672",
+            "3_2121521991396319232",
+            "3_2121522018323779584",
+            "3_2121522049802018816",
+            "3_2121522075118813184"
+          ]
+        },
+        "author_id": "1886054681635704832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121522099533889845",
+        "created_at": "2026-11-14T08:34:19.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:34:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121522099533889845"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/a5UnYzgnGG",
+              "end": 65,
+              "expanded_url": "https://x.com/Manglesuki/status/2121522099533889845/photo/1",
+              "media_key": "3_2121521967438364672",
+              "start": 42,
+              "url": "https://t.co/a5UnYzgnGG"
+            },
+            {
+              "display_url": "pic.x.com/a5UnYzgnGG",
+              "end": 65,
+              "expanded_url": "https://x.com/Manglesuki/status/2121522099533889845/photo/2",
+              "media_key": "3_2121521991396319232",
+              "start": 42,
+              "url": "https://t.co/a5UnYzgnGG"
+            },
+            {
+              "display_url": "pic.x.com/a5UnYzgnGG",
+              "end": 65,
+              "expanded_url": "https://x.com/Manglesuki/status/2121522099533889845/photo/3",
+              "media_key": "3_2121522018323779584",
+              "start": 42,
+              "url": "https://t.co/a5UnYzgnGG"
+            },
+            {
+              "display_url": "pic.x.com/a5UnYzgnGG",
+              "end": 65,
+              "expanded_url": "https://x.com/Manglesuki/status/2121522099533889845/photo/4",
+              "media_key": "3_2121522049802018816",
+              "start": 42,
+              "url": "https://t.co/a5UnYzgnGG"
+            },
+            {
+              "display_url": "pic.x.com/a5UnYzgnGG",
+              "end": 65,
+              "expanded_url": "https://x.com/Manglesuki/status/2121522099533889845/photo/5",
+              "media_key": "3_2121522075118813184",
+              "start": 42,
+              "url": "https://t.co/a5UnYzgnGG"
+            },
+            {
+              "display_url": "x.com/HandleMarke/st…",
+              "end": 89,
+              "expanded_url": "https://twitter.com/HandleMarke/status/2121518526703759709",
+              "start": 66,
+              "url": "https://t.co/I0Z7eNZPGj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121522099533889845",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121521967438364672"
+          },
+          {
+            "media_key": "3_2121521991396319232"
+          },
+          {
+            "media_key": "3_2121522018323779584"
+          },
+          {
+            "media_key": "3_2121522049802018816"
+          },
+          {
+            "media_key": "3_2121522075118813184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121518526703759709",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "如果你有一个嗑药磕到神志不清的弟弟给你发消息发胡话，你还会不会有耐心的回他，引导他 https://t.co/a5UnYzgnGG https://t.co/I0Z7eNZPGj"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1671373071842934784",
+        "conversation_id": "2121518526703759709",
+        "created_at": "2026-11-14T08:20:07.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:20:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121518526703759709"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Manglesuki/sta…",
+              "end": 132,
+              "expanded_url": "https://twitter.com/Manglesuki/status/2121517145171595455",
+              "start": 109,
+              "url": "https://t.co/8wzvcivsxh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121518526703759709",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "所以你想说，你把他拉到健身房里面健过身一次，你很在意他了，陪伴很多了？\n那我觉得他很可怜，因为我也时常拉一些普通的朋友去健身，我真的无法理解——原来拉朋友去健身，是我对他的付出吗？\n而你居然把这视为你对他的核心付出。\n这事你可以类比，如果一个人的母亲病重需要手术和钱，兄弟姐妹都在指责他没有照顾母亲的时候，他就说出了一笔自己给母亲转账给100块钱的账单——这其实证明了他真的没有照顾母亲。\n在亲密关系、友情或家庭关系中，当一个人在实质性的承担、长期的陪伴、或者关键时刻的雪中送炭上交不出合格的答卷时，往往会陷入一种防御心理。他们不是不知道自己没做好，而是不愿面对自己的苍白。于是，他们开始在记忆里大海捞针，把那些零星的、顺带的、几乎不费力气的小事（比如“我曾经带你健过身”、“我跟你聊过天”）无限放大，擦拭干净供奉起来，试图用这些“廉价的符号”来证明自己是一个合格的、甚至付出很多的人。\n当一个人在面对沉重的质疑时，拿出来的“核心证据”竟然是如此轻飘飘的一件小事，这本身就已经给出了答案——因为他真的拿不出更有分量的东西了。\n如果一个人真的付出了心血、时间和资源，他在面对质疑时往往会直接用那些经得起推敲的事实、长期的守护、或者实质性的支持去回应。只有当仓库里空空如野时，才会拿几张废纸当成黄金到处炫耀。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 70,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121517145171595455",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "所以你想说，你把他拉到健身房里面健过身一次，你很在意他了，陪伴很多了？\n那我觉得他很可怜，因为我也时常拉一些普通的朋友去健身，我真的无法理解——原来拉朋友去健身，是我对他的付出吗？\n而你居然把这视为你对他的核心付出。 https://t.co/8wzvcivsxh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2121522099533889845",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1357,
+          "following_count": 127,
+          "like_count": 934,
+          "listed_count": 1,
+          "media_count": 120,
+          "tweet_count": 762
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-21T04:22:55.000Z",
+        "description": "男性主义运动者，主要口号：去除对男性的歧视，权责对等，反对双标。先贤如成在基和沃伦 法雷尔都可以用这句口号概括。\n00后小登 Gen Z\n我们不是统计数据，是代价。我们的困境真实存在\n努力让男性像女性偏袒女性一样偏袒男性。\n建立全球反女权统一阵线\n男性权益运动者，立誓击败女权利维坦。\n女权=女本位\n男权=平权",
+        "id": "1671373071842934784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121521297071210953",
+        "name": "女拳观察员",
+        "pinned_tweet_id": "2096553365656465713",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1671373071842934784/1788334944",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094956080715665408/fSJ9kPTg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1994,
+          "following_count": 160,
+          "like_count": 6261,
+          "listed_count": 6,
+          "media_count": 157,
+          "tweet_count": 4988
+        },
+        "url": "",
+        "username": "HandleMarke",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

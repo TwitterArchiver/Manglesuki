@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1886054681635704832",
+    "conversation_id": "2125152429557633120",
+    "created_at": "2026-11-25T09:29:55.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T10:29:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125522359465701393"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2108423522317963264",
+          "start": 0,
+          "username": "YUSAAASU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125522359465701393",
+    "in_reply_to_user_id": "2108423522317963264",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125152429557633120",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YUSAAASU 笑死我了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1670,
+        "media_key": "3_2125152409462652928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4O21uWQAA63uD.jpg",
+        "width": 1869
+      },
+      {
+        "height": 1385,
+        "media_key": "3_2125152419478691841",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4O3bCW4AEQAgv.jpg",
+        "width": 1885
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886054681635704832",
+        "conversation_id": "2125152429557633120",
+        "created_at": "2026-11-25T09:29:55.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T10:29:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125522359465701393"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2108423522317963264",
+              "start": 0,
+              "username": "YUSAAASU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125522359465701393",
+        "in_reply_to_user_id": "2108423522317963264",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125152429557633120",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YUSAAASU 笑死我了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125152409462652928",
+            "3_2125152419478691841"
+          ]
+        },
+        "author_id": "2108423522317963264",
+        "conversation_id": "2125152429557633120",
+        "created_at": "2026-11-24T08:59:57.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T09:59:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125152429557633120"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Hjj1q0LW8w",
+              "end": 28,
+              "expanded_url": "https://x.com/YUSAAASU/status/2125152429557633120/photo/1",
+              "media_key": "3_2125152409462652928",
+              "start": 5,
+              "url": "https://t.co/Hjj1q0LW8w"
+            },
+            {
+              "display_url": "pic.x.com/Hjj1q0LW8w",
+              "end": 28,
+              "expanded_url": "https://x.com/YUSAAASU/status/2125152429557633120/photo/2",
+              "media_key": "3_2125152419478691841",
+              "start": 5,
+              "url": "https://t.co/Hjj1q0LW8w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125152429557633120",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125152409462652928"
+          },
+          {
+            "media_key": "3_2125152419478691841"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 3525,
+          "like_count": 94,
+          "quote_count": 3,
+          "reply_count": 7,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "鸡哥疯了 https://t.co/Hjj1q0LW8w"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2125522359465701393",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1428,
+          "following_count": 138,
+          "like_count": 973,
+          "listed_count": 1,
+          "media_count": 125,
+          "tweet_count": 826
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-09T05:08:30.000Z",
+        "description": "=湯茶   100↑↓1盒 长期收盐野义\n一个傻缺｜现生忙低能量不怎么社交 只发自己喜欢的东西｜OD｜顺女无性恋｜ENTP-T｜DM🉑｜同类互fo没fo就是忘了可以dm提醒我",
+        "id": "2108423522317963264",
+        "is_identity_verified": false,
+        "location": "🚪52纯绿可以陪你打烤",
+        "most_recent_tweet_id": "2125518280496464111",
+        "name": "ゆさ",
+        "pinned_tweet_id": "2124444656561734026",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108423522317963264/1794454603",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120722429144133632/fW0iF3UC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 350,
+          "following_count": 462,
+          "like_count": 1766,
+          "listed_count": 2,
+          "media_count": 43,
+          "tweet_count": 1154
+        },
+        "url": "",
+        "username": "YUSAAASU",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

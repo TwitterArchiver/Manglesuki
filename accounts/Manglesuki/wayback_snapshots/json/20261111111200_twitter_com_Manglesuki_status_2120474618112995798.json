@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1886054681635704832",
+    "conversation_id": "2120331293154254873",
+    "created_at": "2026-11-11T11:12:00.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T12:12:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120474618112995798"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1936456659326611456",
+          "start": 0,
+          "username": "stonedkangel"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120474618112995798",
+    "in_reply_to_user_id": "1936456659326611456",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120331293154254873",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@stonedkangel 🥺🫂🫂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886054681635704832",
+        "conversation_id": "2120331293154254873",
+        "created_at": "2026-11-11T11:12:00.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T12:12:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120474618112995798"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1936456659326611456",
+              "start": 0,
+              "username": "stonedkangel"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120474618112995798",
+        "in_reply_to_user_id": "1936456659326611456",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120331293154254873",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@stonedkangel 🥺🫂🫂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1936456659326611456",
+        "conversation_id": "2120331293154254873",
+        "created_at": "2026-11-11T01:42:28.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T02:42:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120331293154254873"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120331293154254873",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 55,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Eu realmente queria morrer, não aguento mais existir, mas eu não tenho coragem de me matar, eu sou patética"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser/🏍️凯越525X｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2120474618112995798",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 886,
+          "following_count": 113,
+          "like_count": 842,
+          "listed_count": 0,
+          "media_count": 142,
+          "tweet_count": 662
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-21T16:10:32.000Z",
+        "description": "インターネットエンジェル ﹒ jfashion enthusiast ݂ ݂ 𓆩♱𓆪 ﹒ #地雷 ໒꒰ྀི 𖦹 ˕ × ꒱ྀིა #地雷系 ﹒ #v系 ﹒ #ロリィタ 💉 irl #大崎ナナ & #パレオ ~ ♪ #病みかわいい 4 ever ♡ .ᐟ.ᐟ ͏BFF @mnheraaa",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 48,
+                "start": 45,
+                "tag": "地雷"
+              },
+              {
+                "end": 69,
+                "start": 65,
+                "tag": "地雷系"
+              },
+              {
+                "end": 75,
+                "start": 72,
+                "tag": "v系"
+              },
+              {
+                "end": 83,
+                "start": 78,
+                "tag": "ロリィタ"
+              },
+              {
+                "end": 95,
+                "start": 90,
+                "tag": "大崎ナナ"
+              },
+              {
+                "end": 102,
+                "start": 98,
+                "tag": "パレオ"
+              },
+              {
+                "end": 114,
+                "start": 107,
+                "tag": "病みかわいい"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 143,
+                "start": 134,
+                "username": "mnheraaa"
+              }
+            ]
+          }
+        },
+        "id": "1936456659326611456",
+        "is_identity_verified": false,
+        "location": "21歳 ♡ྀི she/he",
+        "most_recent_tweet_id": "2120331293154254873",
+        "name": "𝒦𝑜𝓉𝑜 ♡ 琥兎",
+        "pinned_tweet_id": "1936853241490239612",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1936456659326611456/1750609329",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1936821973922832384/6E-sH1g7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 711,
+          "following_count": 243,
+          "like_count": 8957,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 1792
+        },
+        "url": "",
+        "username": "stonedkangel",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

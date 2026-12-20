@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1886054681635704832",
+    "conversation_id": "2120468449516491114",
+    "created_at": "2026-11-11T18:38:13.000Z",
+    "display_text_range": [
+      22,
+      154
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T19:38:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120586915653312948"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2096651458959867904",
+          "start": 0,
+          "username": "luxciovo"
+        },
+        {
+          "end": 21,
+          "id": "895585414081150976",
+          "start": 10,
+          "username": "Jayc1world"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120586915653312948",
+    "in_reply_to_user_id": "2096651458959867904",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120583256567689560",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@luxciovo @Jayc1world 如此咄咄逼人的反问是想证明你是对的吗，现实生活过得不好来网上打压人，我理解你，但是希望作为一个人类你要有换位思考的能力，我是前药百wiki主，你不是药圈的不了解，本来我也没想到这帖子会爆，难道说运气好爆了一个帖子不删就是在吃人血馒头吗，那你v我50，看我帖子收费🫡"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886054681635704832",
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-11T18:38:13.000Z",
+        "display_text_range": [
+          22,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T19:38:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120586915653312948"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2096651458959867904",
+              "start": 0,
+              "username": "luxciovo"
+            },
+            {
+              "end": 21,
+              "id": "895585414081150976",
+              "start": 10,
+              "username": "Jayc1world"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120586915653312948",
+        "in_reply_to_user_id": "2096651458959867904",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120583256567689560",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@luxciovo @Jayc1world 如此咄咄逼人的反问是想证明你是对的吗，现实生活过得不好来网上打压人，我理解你，但是希望作为一个人类你要有换位思考的能力，我是前药百wiki主，你不是药圈的不了解，本来我也没想到这帖子会爆，难道说运气好爆了一个帖子不删就是在吃人血馒头吗，那你v我50，看我帖子收费🫡"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2096651458959867904",
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-11T18:23:41.000Z",
+        "display_text_range": [
+          24,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T19:23:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120583256567689560"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1886054681635704832",
+              "start": 0,
+              "username": "Manglesuki"
+            },
+            {
+              "end": 23,
+              "id": "895585414081150976",
+              "start": 12,
+              "username": "Jayc1world"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120583256567689560",
+        "in_reply_to_user_id": "1886054681635704832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120569087281770767",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Manglesuki @Jayc1world 知道自己做的不对还不删贴？那你也是吃你弟的人血馒头？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser/🏍️凯越525X｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2120586915653312948",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1021,
+          "following_count": 116,
+          "like_count": 883,
+          "listed_count": 0,
+          "media_count": 142,
+          "tweet_count": 703
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-06T17:27:52.000Z",
+        "description": "",
+        "id": "2096651458959867904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120583256567689560",
+        "name": "luxcio",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097251035953958912/Y0Zlno3w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 117,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 47
+        },
+        "url": "",
+        "username": "luxciovo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-08-10T09:59:36.000Z",
+        "description": "一个既理性又感性的人，理性在前，感性在后。\n我就是骂人、打假博主。\n本来想好好和你们交流，但看到鼓吹暴力推翻、报复社会的键政帖子，还是会喷、会骂。\n不参与纯粹的对线，只想正常交流的欢迎。",
+        "id": "895585414081150976",
+        "is_identity_verified": false,
+        "location": "Hong Kong ",
+        "most_recent_tweet_id": "2120585789599805648",
+        "name": "Jayc看世界",
+        "pinned_tweet_id": "2110345131761016859",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/895585414081150976/1788947852",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098217979741634560/4RmpUXsK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4345,
+          "following_count": 2978,
+          "like_count": 6348,
+          "listed_count": 4,
+          "media_count": 158,
+          "tweet_count": 4984
+        },
+        "url": "",
+        "username": "Jayc1world",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

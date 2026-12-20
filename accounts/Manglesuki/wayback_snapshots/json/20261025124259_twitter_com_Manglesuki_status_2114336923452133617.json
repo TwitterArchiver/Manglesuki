@@ -1,0 +1,423 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1886054681635704832",
+    "conversation_id": "2112093889473442015",
+    "created_at": "2026-10-25T12:42:59.000Z",
+    "display_text_range": [
+      43,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T13:42:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114336923452133617"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1319460122",
+          "start": 0,
+          "username": "drug_artist3"
+        },
+        {
+          "end": 29,
+          "id": "1629877998148042757",
+          "start": 14,
+          "username": "99905230523aol"
+        },
+        {
+          "end": 42,
+          "id": "1990368873632436224",
+          "start": 30,
+          "username": "lil_tea_cpp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114336923452133617",
+    "in_reply_to_user_id": "1319460122",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112312037510729926",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@drug_artist3 @99905230523aol @lil_tea_cpp 草"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886054681635704832",
+        "conversation_id": "2112093889473442015",
+        "created_at": "2026-10-25T12:42:59.000Z",
+        "display_text_range": [
+          43,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T13:42:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114336923452133617"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1319460122",
+              "start": 0,
+              "username": "drug_artist3"
+            },
+            {
+              "end": 29,
+              "id": "1629877998148042757",
+              "start": 14,
+              "username": "99905230523aol"
+            },
+            {
+              "end": 42,
+              "id": "1990368873632436224",
+              "start": 30,
+              "username": "lil_tea_cpp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114336923452133617",
+        "in_reply_to_user_id": "1319460122",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112312037510729926",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@drug_artist3 @99905230523aol @lil_tea_cpp 草"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1319460122",
+        "conversation_id": "2112093889473442015",
+        "created_at": "2026-10-19T22:36:49.000Z",
+        "display_text_range": [
+          29,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T23:36:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112312037510729926"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1629877998148042757",
+              "start": 0,
+              "username": "99905230523aol"
+            },
+            {
+              "end": 28,
+              "id": "1990368873632436224",
+              "start": 16,
+              "username": "lil_tea_cpp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112312037510729926",
+        "in_reply_to_user_id": "1629877998148042757",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 24,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112093889473442015",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@99905230523aol @lil_tea_cpp 上一个这么说的人是爱德华"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser/🏍️凯越525X｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2114336923452133617",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 886,
+          "following_count": 105,
+          "like_count": 793,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 616
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-04-01T01:52:04.000Z",
+        "description": "原药物百科wiki主",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "http://yaowubaike.ca",
+                "start": 0,
+                "url": "https://t.co/vAHuU09ILv"
+              }
+            ]
+          }
+        },
+        "id": "1319460122",
+        "is_identity_verified": false,
+        "location": "Xanax 天国",
+        "most_recent_tweet_id": "2113532494029132123",
+        "name": "沐雨",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1319460122/1792451704",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112305788509425664/O4CSxWFJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 23,
+          "like_count": 8,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 6
+        },
+        "url": "https://t.co/vAHuU09ILv",
+        "username": "drug_artist3",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-26T16:16:23.000Z",
+        "description": "想称呼我就叫我安那其，双性恋🌈，一位普通的罪木厨，超高校级的oder💊，孤独症谱系人⚠️，？tx，11年，传奇药师攒学费中☠️兜麦合伙人@doumaiNPS/正在期盼大麻与致幻剂合法化/实验室@zzzzuimu\n群组: https://t.co/gYcSYOk65W\n小号：@Anarchyunity",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 68,
+                "username": "doumaiNPS"
+              },
+              {
+                "end": 105,
+                "start": 96,
+                "username": "zzzzuimu"
+              },
+              {
+                "end": 150,
+                "start": 137,
+                "username": "Anarchyunity"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "discord.gg/6uFMpBV9Xw",
+                "end": 133,
+                "expanded_url": "https://discord.gg/6uFMpBV9Xw",
+                "start": 110,
+                "url": "https://t.co/gYcSYOk65W"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+yni2P3MRcnw3Y…",
+                "end": 23,
+                "expanded_url": "https://t.me/+yni2P3MRcnw3YWM0",
+                "start": 0,
+                "url": "https://t.co/k7Syni4r9X"
+              }
+            ]
+          }
+        },
+        "id": "1629877998148042757",
+        "is_identity_verified": false,
+        "location": "有任何需要加我tg",
+        "most_recent_tweet_id": "2114335332879729003",
+        "name": "无政府主义联盟（PEA🌵）",
+        "pinned_tweet_id": "2107838881475465240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1629877998148042757/1790917014",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107339842220875776/Vud6uzNW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1164,
+          "following_count": 206,
+          "like_count": 183,
+          "listed_count": 0,
+          "media_count": 135,
+          "tweet_count": 898
+        },
+        "url": "https://t.co/k7Syni4r9X",
+        "username": "99905230523aol",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-17T10:38:23.000Z",
+        "description": "she/her, infp\n媳妇: @TSKrwglq\n偶像: @bghtnya\n妈妈: @Irosas_sub\n闺蜜: @error4221018\n双相 + adhd + bpd + cptsd\nsuper coder; trash rapper\nemail: lil.tea.cpp@gmail.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 27,
+                "start": 18,
+                "username": "TSKrwglq"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "bghtnya"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "Irosas_sub"
+              },
+              {
+                "end": 74,
+                "start": 61,
+                "username": "error4221018"
+              }
+            ]
+          }
+        },
+        "id": "1990368873632436224",
+        "is_identity_verified": false,
+        "location": "我在 0531 很想霜月",
+        "most_recent_tweet_id": "2114334233980490069",
+        "name": "lil_tea 你茶姐🍥",
+        "pinned_tweet_id": "2110342769533423945",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1990368873632436224/1786183551",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098846514810699776/bKU9exnL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 481,
+          "following_count": 622,
+          "like_count": 27594,
+          "listed_count": 0,
+          "media_count": 124,
+          "tweet_count": 2760
+        },
+        "url": "",
+        "username": "lil_tea_cpp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

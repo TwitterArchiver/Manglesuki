@@ -1,0 +1,322 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1886054681635704832",
+    "conversation_id": "2123349685876449660",
+    "created_at": "2026-11-19T09:36:29.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T10:36:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123349685876449660"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yuda5_8964/sta…",
+          "end": 44,
+          "expanded_url": "https://twitter.com/yuda5_8964/status/2123066014862811631",
+          "start": 21,
+          "url": "https://t.co/NBmYNxK5pK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123349685876449660",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123066014862811631",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这届网友到底他妈哪里来这么多几把抽象视频 https://t.co/NBmYNxK5pK"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 34423,
+        "height": 720,
+        "media_key": "13_2123065815289548800",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123065815289548800/img/aiILCJViD7Zfas6I.jpg",
+        "public_metrics": {
+          "view_count": 82826
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123065815289548800/vid/avc1/480x270/-NSPxzHrUuEWiv4P.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123065815289548800/vid/avc1/640x360/N9TjeLGx5XnsNx47.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123065815289548800/vid/avc1/1280x720/XQXtnH9TJkPByDH7.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123065815289548800/pl/UpXzm4jD79LkKXxa.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886054681635704832",
+        "conversation_id": "2123349685876449660",
+        "created_at": "2026-11-19T09:36:29.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T10:36:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123349685876449660"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yuda5_8964/sta…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/yuda5_8964/status/2123066014862811631",
+              "start": 21,
+              "url": "https://t.co/NBmYNxK5pK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123349685876449660",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123066014862811631",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这届网友到底他妈哪里来这么多几把抽象视频 https://t.co/NBmYNxK5pK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123065815289548800"
+          ]
+        },
+        "author_id": "3013093352",
+        "conversation_id": "2123066014862811631",
+        "created_at": "2026-11-18T14:49:17.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T15:49:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123066014862811631"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ihuw3GJkmL",
+              "end": 40,
+              "expanded_url": "https://x.com/yuda5_8964/status/2123066014862811631/video/1",
+              "media_key": "13_2123065815289548800",
+              "start": 17,
+              "url": "https://t.co/ihuw3GJkmL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123066014862811631",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2123065815289548800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 41,
+          "impression_count": 139626,
+          "like_count": 289,
+          "quote_count": 9,
+          "reply_count": 34,
+          "retweet_count": 45
+        },
+        "reply_settings": "everyone",
+        "text": "沐雨描述的春风死法belike: https://t.co/ihuw3GJkmL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2123349685876449660",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1408,
+          "following_count": 133,
+          "like_count": 924,
+          "listed_count": 1,
+          "media_count": 119,
+          "tweet_count": 797
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-08T06:24:41.000Z",
+        "description": "似掉的大号@yuda4_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 5,
+                "username": "yuda4_8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuda214361",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuda214361",
+                "start": 0,
+                "url": "https://t.co/yymNQ7Kme9"
+              }
+            ]
+          }
+        },
+        "id": "3013093352",
+        "is_identity_verified": false,
+        "location": "离你-1距离",
+        "most_recent_tweet_id": "2123345087572938830",
+        "name": "𝖞𝖚𝖉𝖆🏴‍☠️(5.0)",
+        "pinned_tweet_id": "2121271562775220277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3013093352/1793588770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115468250868051968/WF0vPB86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 356,
+          "following_count": 336,
+          "like_count": 9700,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 1747
+        },
+        "url": "https://t.co/yymNQ7Kme9",
+        "username": "yuda5_8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

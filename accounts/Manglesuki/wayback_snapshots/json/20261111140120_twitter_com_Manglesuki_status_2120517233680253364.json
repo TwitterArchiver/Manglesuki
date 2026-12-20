@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1886054681635704832",
+    "conversation_id": "2120468449516491114",
+    "created_at": "2026-11-11T14:01:20.000Z",
+    "display_text_range": [
+      10,
+      149
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T15:01:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120517233680253364"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1948646694197100549",
+          "start": 0,
+          "username": "Myth0828"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120517233680253364",
+    "in_reply_to_user_id": "1948646694197100549",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120516207958991070",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Myth0828 好，我满屏脏话打扰到您先给您道个歉，但是沐雨这人再怎么傻逼他也算是我很亲的人了，设想一下您的至亲好友被人拿去吃人血馒头炒作我觉得是个人都会很愤怒，收费这件事我认为他应该先争取沐雨的同意，他确实不爱惜自己，让很多人困扰，我也很难受，但是人各有命，你不能因为你是健全人就用自己的视角"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886054681635704832",
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-11T14:01:20.000Z",
+        "display_text_range": [
+          10,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T15:01:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120517233680253364"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1948646694197100549",
+              "start": 0,
+              "username": "Myth0828"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120517233680253364",
+        "in_reply_to_user_id": "1948646694197100549",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120516207958991070",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Myth0828 好，我满屏脏话打扰到您先给您道个歉，但是沐雨这人再怎么傻逼他也算是我很亲的人了，设想一下您的至亲好友被人拿去吃人血馒头炒作我觉得是个人都会很愤怒，收费这件事我认为他应该先争取沐雨的同意，他确实不爱惜自己，让很多人困扰，我也很难受，但是人各有命，你不能因为你是健全人就用自己的视角"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948646694197100549",
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-11T13:57:15.000Z",
+        "display_text_range": [
+          12,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T14:57:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120516207958991070"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1886054681635704832",
+              "start": 0,
+              "username": "Manglesuki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120516207958991070",
+        "in_reply_to_user_id": "1886054681635704832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 90,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120514860303995094",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Manglesuki 戾气重是因为\n1你这个满屏脏话的帖子先跳到了我的主页\n2我在看完你的描述后觉得你并不占理，我在上面说了\n3我一点也不同情那些对自己的身体都不尊重的人，就像张雪峰死后被大家玩梗一样，对自己都不尊重的人不配得到别人的尊重"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser/🏍️凯越525X｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2120517233680253364",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 904,
+          "following_count": 113,
+          "like_count": 849,
+          "listed_count": 0,
+          "media_count": 142,
+          "tweet_count": 671
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-25T07:29:23.000Z",
+        "description": "梦限大团推 ｜",
+        "id": "1948646694197100549",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120517151975219352",
+        "name": "Myth",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115343969018429441/KpxeRL7S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 223,
+          "like_count": 1375,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 408
+        },
+        "url": "",
+        "username": "Myth0828",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

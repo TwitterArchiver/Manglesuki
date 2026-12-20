@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1886054681635704832",
+    "conversation_id": "2117840736238600612",
+    "created_at": "2026-11-04T22:11:33.000Z",
+    "display_text_range": [
+      8,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T23:11:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118103884724084900"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2099167622025900032",
+          "start": 0,
+          "username": "SCRL49"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118103884724084900",
+    "in_reply_to_user_id": "2099167622025900032",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117840736238600612",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SCRL49 学英语的还是看片的🤔"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886054681635704832",
+        "conversation_id": "2117840736238600612",
+        "created_at": "2026-11-04T22:11:33.000Z",
+        "display_text_range": [
+          8,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T23:11:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118103884724084900"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2099167622025900032",
+              "start": 0,
+              "username": "SCRL49"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118103884724084900",
+        "in_reply_to_user_id": "2099167622025900032",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117840736238600612",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SCRL49 学英语的还是看片的🤔"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2099167622025900032",
+        "conversation_id": "2117840736238600612",
+        "created_at": "2026-11-04T04:45:53.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T05:45:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117840736238600612"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117840736238600612",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 123,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我来x上是为了学英语的，有母语英语的外国朋友愿意跟我聊聊天吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser/🏍️凯越525X｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2118103884724084900",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 891,
+          "following_count": 112,
+          "like_count": 826,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 650
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-13T16:11:18.000Z",
+        "description": "活人微死",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "nmsl.com",
+                "end": 23,
+                "expanded_url": "http://www.nmsl.com",
+                "start": 0,
+                "url": "https://t.co/Aud9IENx94"
+              }
+            ]
+          }
+        },
+        "id": "2099167622025900032",
+        "is_identity_verified": false,
+        "location": "冥界",
+        "most_recent_tweet_id": "2117907145484390669",
+        "name": "二次元牢风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2099167622025900032/1789330777",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099614731384578048/ur3ALaTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 27,
+          "like_count": 68,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 221
+        },
+        "url": "https://t.co/Aud9IENx94",
+        "username": "SCRL49",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

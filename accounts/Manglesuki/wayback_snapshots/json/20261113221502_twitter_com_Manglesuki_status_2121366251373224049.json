@@ -1,0 +1,436 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121366198483120128",
+        "3_2121366211124748288",
+        "3_2121366222029955072",
+        "3_2121366232301809664",
+        "3_2121366241868959744"
+      ]
+    },
+    "author_id": "1886054681635704832",
+    "conversation_id": "2120468449516491114",
+    "created_at": "2026-11-13T22:15:02.000Z",
+    "display_text_range": [
+      9,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T23:15:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121366251373224049"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2113592870859096064",
+          "start": 0,
+          "username": "jmyori6"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/CLmNlpbPUN",
+          "end": 104,
+          "expanded_url": "https://x.com/Manglesuki/status/2121366251373224049/photo/1",
+          "media_key": "3_2121366198483120128",
+          "start": 81,
+          "url": "https://t.co/CLmNlpbPUN"
+        },
+        {
+          "display_url": "pic.x.com/CLmNlpbPUN",
+          "end": 104,
+          "expanded_url": "https://x.com/Manglesuki/status/2121366251373224049/photo/2",
+          "media_key": "3_2121366211124748288",
+          "start": 81,
+          "url": "https://t.co/CLmNlpbPUN"
+        },
+        {
+          "display_url": "pic.x.com/CLmNlpbPUN",
+          "end": 104,
+          "expanded_url": "https://x.com/Manglesuki/status/2121366251373224049/photo/3",
+          "media_key": "3_2121366222029955072",
+          "start": 81,
+          "url": "https://t.co/CLmNlpbPUN"
+        },
+        {
+          "display_url": "pic.x.com/CLmNlpbPUN",
+          "end": 104,
+          "expanded_url": "https://x.com/Manglesuki/status/2121366251373224049/photo/4",
+          "media_key": "3_2121366232301809664",
+          "start": 81,
+          "url": "https://t.co/CLmNlpbPUN"
+        },
+        {
+          "display_url": "pic.x.com/CLmNlpbPUN",
+          "end": 104,
+          "expanded_url": "https://x.com/Manglesuki/status/2121366251373224049/photo/5",
+          "media_key": "3_2121366241868959744",
+          "start": 81,
+          "url": "https://t.co/CLmNlpbPUN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121366251373224049",
+    "in_reply_to_user_id": "2113592870859096064",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121366198483120128"
+      },
+      {
+        "media_key": "3_2121366211124748288"
+      },
+      {
+        "media_key": "3_2121366222029955072"
+      },
+      {
+        "media_key": "3_2121366232301809664"
+      },
+      {
+        "media_key": "3_2121366241868959744"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120796352095666567",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jmyori6 肯定劝了但是跟帖子不相关所以没放，并且他是个很不守信的人，答应我要好好生活了，后来还是自甘堕落使劲嗑药，我很难过，也很无奈，我尽力了，我做不到 https://t.co/CLmNlpbPUN"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2780,
+        "media_key": "3_2121366198483120128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXCbUWsbcAAqpvH.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2780,
+        "media_key": "3_2121366211124748288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXCbVFybYAAcPA_.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2780,
+        "media_key": "3_2121366222029955072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXCbVuaboAAlWYo.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2780,
+        "media_key": "3_2121366232301809664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXCbWUrbsAAJCEf.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2780,
+        "media_key": "3_2121366241868959744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXCbW4Ua0AAZFA3.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121366198483120128",
+            "3_2121366211124748288",
+            "3_2121366222029955072",
+            "3_2121366232301809664",
+            "3_2121366241868959744"
+          ]
+        },
+        "author_id": "1886054681635704832",
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-13T22:15:02.000Z",
+        "display_text_range": [
+          9,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T23:15:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121366251373224049"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2113592870859096064",
+              "start": 0,
+              "username": "jmyori6"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CLmNlpbPUN",
+              "end": 104,
+              "expanded_url": "https://x.com/Manglesuki/status/2121366251373224049/photo/1",
+              "media_key": "3_2121366198483120128",
+              "start": 81,
+              "url": "https://t.co/CLmNlpbPUN"
+            },
+            {
+              "display_url": "pic.x.com/CLmNlpbPUN",
+              "end": 104,
+              "expanded_url": "https://x.com/Manglesuki/status/2121366251373224049/photo/2",
+              "media_key": "3_2121366211124748288",
+              "start": 81,
+              "url": "https://t.co/CLmNlpbPUN"
+            },
+            {
+              "display_url": "pic.x.com/CLmNlpbPUN",
+              "end": 104,
+              "expanded_url": "https://x.com/Manglesuki/status/2121366251373224049/photo/3",
+              "media_key": "3_2121366222029955072",
+              "start": 81,
+              "url": "https://t.co/CLmNlpbPUN"
+            },
+            {
+              "display_url": "pic.x.com/CLmNlpbPUN",
+              "end": 104,
+              "expanded_url": "https://x.com/Manglesuki/status/2121366251373224049/photo/4",
+              "media_key": "3_2121366232301809664",
+              "start": 81,
+              "url": "https://t.co/CLmNlpbPUN"
+            },
+            {
+              "display_url": "pic.x.com/CLmNlpbPUN",
+              "end": 104,
+              "expanded_url": "https://x.com/Manglesuki/status/2121366251373224049/photo/5",
+              "media_key": "3_2121366241868959744",
+              "start": 81,
+              "url": "https://t.co/CLmNlpbPUN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121366251373224049",
+        "in_reply_to_user_id": "2113592870859096064",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121366198483120128"
+          },
+          {
+            "media_key": "3_2121366211124748288"
+          },
+          {
+            "media_key": "3_2121366222029955072"
+          },
+          {
+            "media_key": "3_2121366232301809664"
+          },
+          {
+            "media_key": "3_2121366241868959744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120796352095666567",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jmyori6 肯定劝了但是跟帖子不相关所以没放，并且他是个很不守信的人，答应我要好好生活了，后来还是自甘堕落使劲嗑药，我很难过，也很无奈，我尽力了，我做不到 https://t.co/CLmNlpbPUN"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2113592870859096064",
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-12T08:30:27.000Z",
+        "display_text_range": [
+          12,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T09:30:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120796352095666567"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1886054681635704832",
+              "start": 0,
+              "username": "Manglesuki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120796352095666567",
+        "in_reply_to_user_id": "1886054681635704832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120468449516491114",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Manglesuki 他要自杀了   没劝吗  好可惜   我身边的人要是离开的话我会很难过"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2121366251373224049",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1349,
+          "following_count": 127,
+          "like_count": 925,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 749
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-23T11:28:02.000Z",
+        "description": "",
+        "id": "2113592870859096064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120801702563692925",
+        "name": "晚安",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113593526491713536/b5sEdQw8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 0,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 6
+        },
+        "url": "",
+        "username": "jmyori6",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1886054681635704832",
+    "conversation_id": "2133911775737508023",
+    "created_at": "2026-12-18T20:50:37.000Z",
+    "display_text_range": [
+      16,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T21:50:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134028583849038148"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "763983091195011073",
+          "start": 0,
+          "username": "seno_ryunosuke"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134028583849038148",
+    "in_reply_to_user_id": "763983091195011073",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133911775737508023",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@seno_ryunosuke そのくちばしはどうしたの？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2133911768414240768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0tcopbQAA1D8C.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886054681635704832",
+        "conversation_id": "2133911775737508023",
+        "created_at": "2026-12-18T20:50:37.000Z",
+        "display_text_range": [
+          16,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T21:50:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134028583849038148"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "763983091195011073",
+              "start": 0,
+              "username": "seno_ryunosuke"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134028583849038148",
+        "in_reply_to_user_id": "763983091195011073",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133911775737508023",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@seno_ryunosuke そのくちばしはどうしたの？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133911768414240768"
+          ]
+        },
+        "author_id": "763983091195011073",
+        "conversation_id": "2133911775737508023",
+        "created_at": "2026-12-18T13:06:28.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T14:06:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133911775737508023"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OMlXHj2uCY",
+              "end": 37,
+              "expanded_url": "https://x.com/seno_ryunosuke/status/2133911775737508023/photo/1",
+              "media_key": "3_2133911768414240768",
+              "start": 14,
+              "url": "https://t.co/OMlXHj2uCY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133911775737508023",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2133911768414240768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 1551,
+          "like_count": 172,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "地震\n怖かったよ（；＿；） https://t.co/OMlXHj2uCY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/玄鸮｜ENTP｜女生｜泛性恋｜前药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser｜请找我玩！交朋友可以私信我！会回和我互动多的！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 33,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2134028583849038148",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2052061938461638924",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1506,
+          "following_count": 143,
+          "like_count": 1120,
+          "listed_count": 2,
+          "media_count": 136,
+          "tweet_count": 907
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-08-12T06:18:57.000Z",
+        "description": "カラスのうみうさんと暮らしています。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ameblo.jp/tyapapapa",
+                "end": 23,
+                "expanded_url": "https://ameblo.jp/tyapapapa",
+                "start": 0,
+                "url": "https://t.co/IrEZ4deVAK"
+              }
+            ]
+          }
+        },
+        "id": "763983091195011073",
+        "is_identity_verified": false,
+        "location": "日本 北海道",
+        "most_recent_tweet_id": "2134010783873077255",
+        "name": "せのお",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/763983091195011073/1493123952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/763984337985413126/VGCFvu9G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2286,
+          "following_count": 346,
+          "like_count": 23993,
+          "listed_count": 31,
+          "media_count": 2234,
+          "tweet_count": 8206
+        },
+        "url": "https://t.co/IrEZ4deVAK",
+        "username": "seno_ryunosuke",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

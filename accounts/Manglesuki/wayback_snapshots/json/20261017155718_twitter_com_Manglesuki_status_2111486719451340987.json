@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1886054681635704832",
+    "conversation_id": "2106559461980578059",
+    "created_at": "2026-10-17T15:57:18.000Z",
+    "display_text_range": [
+      28,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T16:57:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111486719451340987"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1811772776858157061",
+          "start": 0,
+          "username": "hana_chan0000"
+        },
+        {
+          "end": 27,
+          "id": "2076292469667532800",
+          "start": 15,
+          "username": "SankakuFuu3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111486719451340987",
+    "in_reply_to_user_id": "1811772776858157061",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106719975767437322",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hana_chan0000 @SankakuFuu3 妈了逼你看我推，我扎进去400mg，肌注，没有b用气死我了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886054681635704832",
+        "conversation_id": "2106559461980578059",
+        "created_at": "2026-10-17T15:57:18.000Z",
+        "display_text_range": [
+          28,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T16:57:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111486719451340987"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1811772776858157061",
+              "start": 0,
+              "username": "hana_chan0000"
+            },
+            {
+              "end": 27,
+              "id": "2076292469667532800",
+              "start": 15,
+              "username": "SankakuFuu3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111486719451340987",
+        "in_reply_to_user_id": "1811772776858157061",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106719975767437322",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hana_chan0000 @SankakuFuu3 妈了逼你看我推，我扎进去400mg，肌注，没有b用气死我了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1811772776858157061",
+        "conversation_id": "2106559461980578059",
+        "created_at": "2026-10-04T12:15:57.000Z",
+        "display_text_range": [
+          13,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T13:15:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106719975767437322"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2076292469667532800",
+              "start": 0,
+              "username": "SankakuFuu3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106719975767437322",
+        "in_reply_to_user_id": "2076292469667532800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 114,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106631139112923167",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SankakuFuu3 完全没有幻，是假货"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser/🏍️凯越525X｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2111486719451340987",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 851,
+          "following_count": 106,
+          "like_count": 765,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 579
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-12T14:41:22.000Z",
+        "description": "ftx/OD/ED/代词随意，LGBTQ友好，是chy药商！！\n很温良欢迎和我扩列交友😘😘请积极加我tg群组🥺\n恋人： @yangyv_huntun /🕯 @Mercydrugs1  /闺蜜 @noshiro427 /公主殿下 @AllforOverdose 群组⬇️⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 74,
+                "start": 60,
+                "username": "yangyv_huntun"
+              },
+              {
+                "end": 90,
+                "start": 78,
+                "username": "Mercydrugs1"
+              },
+              {
+                "end": 107,
+                "start": 96,
+                "username": "noshiro427"
+              },
+              {
+                "end": 129,
+                "start": 114,
+                "username": "AllforOverdose"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+TReakHsTdWk5Z…",
+                "end": 23,
+                "expanded_url": "https://t.me/+TReakHsTdWk5ZTQ1",
+                "start": 0,
+                "url": "https://t.co/IxQSOq119W"
+              }
+            ]
+          }
+        },
+        "id": "1811772776858157061",
+        "is_identity_verified": false,
+        "location": "Neptune",
+        "most_recent_tweet_id": "2111457853924167908",
+        "name": "后现代橄榄油",
+        "pinned_tweet_id": "2055229535470367067",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1811772776858157061/1789722052",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062789350874890240/plgLA5bj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 277,
+          "following_count": 218,
+          "like_count": 974,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 285
+        },
+        "url": "https://t.co/IxQSOq119W",
+        "username": "hana_chan0000",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-12T13:13:09.000Z",
+        "description": "",
+        "id": "2076292469667532800",
+        "is_identity_verified": false,
+        "location": "守恒与虚无之地",
+        "most_recent_tweet_id": "2110261847064748047",
+        "name": "三角　楓🍥#参宿七",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076292469667532800/1783870999",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103689723185373184/YUUNwDaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 499,
+          "following_count": 446,
+          "like_count": 2181,
+          "listed_count": 1,
+          "media_count": 30,
+          "tweet_count": 613
+        },
+        "url": "",
+        "username": "SankakuFuu3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

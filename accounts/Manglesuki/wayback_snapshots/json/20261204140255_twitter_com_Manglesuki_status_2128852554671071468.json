@@ -1,0 +1,363 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2128758744863444992"
+      ],
+      "media_source_tweet_id": [
+        "2128758768557007317"
+      ]
+    },
+    "author_id": "1886054681635704832",
+    "conversation_id": "2128852554671071468",
+    "created_at": "2026-12-04T14:02:55.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T15:02:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128852554671071468"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1740695681600282624",
+          "start": 3,
+          "username": "Norifuls"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TliMc83WoN",
+          "end": 52,
+          "expanded_url": "https://x.com/Norifuls/status/2128758768557007317/video/1",
+          "media_key": "13_2128758744863444992",
+          "start": 29,
+          "url": "https://t.co/TliMc83WoN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128852554671071468",
+    "lang": "ht",
+    "media_metadata": [
+      {
+        "media_key": "13_2128758744863444992"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1745
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128758768557007317",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Norifuls: merry ravenmas https://t.co/TliMc83WoN"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10966,
+        "height": 1024,
+        "media_key": "13_2128758744863444992",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128758744863444992/img/5ryxRwwzioTWFtwd.jpg",
+        "public_metrics": {
+          "view_count": 46986
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128758744863444992/vid/avc1/320x568/yl07tVAoHxkgpWYV.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128758744863444992/vid/avc1/480x852/WxdN_-bNVCrTNjzU.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128758744863444992/vid/avc1/576x1024/HTNV7pkGCRCfRI9g.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128758744863444992/pl/C9mpBTaL64PYK4ra.m3u8?v=772"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128758744863444992"
+          ],
+          "media_source_tweet_id": [
+            "2128758768557007317"
+          ]
+        },
+        "author_id": "1886054681635704832",
+        "conversation_id": "2128852554671071468",
+        "created_at": "2026-12-04T14:02:55.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T15:02:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128852554671071468"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1740695681600282624",
+              "start": 3,
+              "username": "Norifuls"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TliMc83WoN",
+              "end": 52,
+              "expanded_url": "https://x.com/Norifuls/status/2128758768557007317/video/1",
+              "media_key": "13_2128758744863444992",
+              "start": 29,
+              "url": "https://t.co/TliMc83WoN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128852554671071468",
+        "lang": "ht",
+        "media_metadata": [
+          {
+            "media_key": "13_2128758744863444992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1745
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128758768557007317",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Norifuls: merry ravenmas https://t.co/TliMc83WoN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128758744863444992"
+          ]
+        },
+        "author_id": "1740695681600282624",
+        "conversation_id": "2128758768557007317",
+        "created_at": "2026-12-04T07:50:15.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T08:50:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128758768557007317"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TliMc83WoN",
+              "end": 38,
+              "expanded_url": "https://x.com/Norifuls/status/2128758768557007317/video/1",
+              "media_key": "13_2128758744863444992",
+              "start": 15,
+              "url": "https://t.co/TliMc83WoN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128758768557007317",
+        "lang": "ht",
+        "media_metadata": [
+          {
+            "media_key": "13_2128758744863444992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1305,
+          "impression_count": 150530,
+          "like_count": 9142,
+          "quote_count": 118,
+          "reply_count": 10,
+          "retweet_count": 1745
+        },
+        "reply_settings": "everyone",
+        "text": "merry ravenmas https://t.co/TliMc83WoN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2128852554671071468",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1439,
+          "following_count": 136,
+          "like_count": 1034,
+          "listed_count": 1,
+          "media_count": 128,
+          "tweet_count": 871
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-29T11:26:15.000Z",
+        "description": "hi I post various of shitpost || @Nori2fuls for cute animal and fanart ena retweets",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 33,
+                "username": "Nori2fuls"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "joelgc.com/@Norifuls",
+                "end": 23,
+                "expanded_url": "https://joelgc.com/@Norifuls",
+                "start": 0,
+                "url": "https://t.co/FGhfoNVu3F"
+              }
+            ]
+          }
+        },
+        "id": "1740695681600282624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128758768557007317",
+        "name": "Иorifuls 🏳️‍⚧️",
+        "pinned_tweet_id": "2127119936728478014",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1740695681600282624/1795700725",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127108380883877888/ByKpwaKm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1270,
+          "following_count": 148,
+          "like_count": 6067,
+          "listed_count": 4,
+          "media_count": 144,
+          "tweet_count": 320
+        },
+        "url": "https://t.co/FGhfoNVu3F",
+        "username": "Norifuls",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132996671403614208"
+      ],
+      "media_source_tweet_id": [
+        "2132996706405154893"
+      ]
+    },
+    "author_id": "1886054681635704832",
+    "conversation_id": "2133846120304697584",
+    "created_at": "2026-12-18T08:45:34.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T09:45:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133846120304697584"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2128122782797975552",
+          "start": 3,
+          "username": "C8H17NO2_love"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zgKz3pRJuD",
+          "end": 75,
+          "expanded_url": "https://x.com/C8H17NO2_love/status/2132996706405154893/photo/1",
+          "media_key": "3_2132996671403614208",
+          "start": 52,
+          "url": "https://t.co/zgKz3pRJuD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133846120304697584",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2132996671403614208"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132996706405154893",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @C8H17NO2_love: 精神病院墙上的文字谁能绷住\n打码的是一些人留的联系方式和电话号码 https://t.co/zgKz3pRJuD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2132996671403614208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZntK-oaYAAMnQW.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132996671403614208"
+          ],
+          "media_source_tweet_id": [
+            "2132996706405154893"
+          ]
+        },
+        "author_id": "1886054681635704832",
+        "conversation_id": "2133846120304697584",
+        "created_at": "2026-12-18T08:45:34.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T09:45:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133846120304697584"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2128122782797975552",
+              "start": 3,
+              "username": "C8H17NO2_love"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zgKz3pRJuD",
+              "end": 75,
+              "expanded_url": "https://x.com/C8H17NO2_love/status/2132996706405154893/photo/1",
+              "media_key": "3_2132996671403614208",
+              "start": 52,
+              "url": "https://t.co/zgKz3pRJuD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133846120304697584",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132996671403614208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132996706405154893",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @C8H17NO2_love: 精神病院墙上的文字谁能绷住\n打码的是一些人留的联系方式和电话号码 https://t.co/zgKz3pRJuD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132996671403614208"
+          ]
+        },
+        "author_id": "2128122782797975552",
+        "conversation_id": "2132996706405154893",
+        "created_at": "2026-12-16T00:30:18.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T01:30:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132996706405154893"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zgKz3pRJuD",
+              "end": 56,
+              "expanded_url": "https://x.com/C8H17NO2_love/status/2132996706405154893/photo/1",
+              "media_key": "3_2132996671403614208",
+              "start": 33,
+              "url": "https://t.co/zgKz3pRJuD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132996706405154893",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132996671403614208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 40,
+          "impression_count": 26003,
+          "like_count": 337,
+          "quote_count": 7,
+          "reply_count": 40,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "精神病院墙上的文字谁能绷住\n打码的是一些人留的联系方式和电话号码 https://t.co/zgKz3pRJuD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "GB",
+              "full_name": "City of London, England, United Kingdom",
+              "geo": {
+                "coordinates": [
+                  -0.09184,
+                  51.51279
+                ],
+                "type": "Point"
+              },
+              "locality": "City of London",
+              "region": "England",
+              "sub_region": "Greater London"
+            }
+          ]
+        },
+        "description": "我是Onyxx/玄鸮｜ENTP｜女生｜泛性恋｜前药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser｜请找我玩！交朋友可以私信我！会回和我互动多的！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 33,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2133846120304697584",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2052061938461638924",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1505,
+          "following_count": 141,
+          "like_count": 1113,
+          "listed_count": 2,
+          "media_count": 136,
+          "tweet_count": 905
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-02T13:45:54.000Z",
+        "description": "10丨♀丨AuDHD\n姐姐@Nemuri_0717",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 13,
+                "username": "Nemuri_0717"
+              }
+            ]
+          }
+        },
+        "id": "2128122782797975552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133741664867102750",
+        "name": "Lyrica_8964",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2128122782797975552/1796232286",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128124493356802048/i7W5neCu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 459,
+          "following_count": 91,
+          "like_count": 149,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 149
+        },
+        "url": "",
+        "username": "C8H17NO2_love",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

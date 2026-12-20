@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1886054681635704832",
+    "conversation_id": "2131312448200171556",
+    "created_at": "2026-12-11T08:57:40.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T09:57:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131312448200171556"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1519246666242699266",
+          "start": 3,
+          "username": "ceresares"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131312448200171556",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 677
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131098023673331860",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ceresares: t’es une planche de surf ? enculé"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886054681635704832",
+        "conversation_id": "2131312448200171556",
+        "created_at": "2026-12-11T08:57:40.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T09:57:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131312448200171556"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1519246666242699266",
+              "start": 3,
+              "username": "ceresares"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131312448200171556",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 677
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131098023673331860",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ceresares: t’es une planche de surf ? enculé"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1519246666242699266",
+        "conversation_id": "2131098023673331860",
+        "created_at": "2026-12-10T18:45:37.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T19:45:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131098023673331860"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/foiredeluxe/st…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/foiredeluxe/status/2130786571301577060",
+              "start": 34,
+              "url": "https://t.co/C8IlPHLDOk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131098023673331860",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 201,
+          "impression_count": 121533,
+          "like_count": 8710,
+          "quote_count": 35,
+          "reply_count": 26,
+          "retweet_count": 677
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130786571301577060",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "t’es une planche de surf ? enculé https://t.co/C8IlPHLDOk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "description": "我是Onyxx/玄鸮｜ENTP｜女生｜泛性恋｜前药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser｜请找我玩！交朋友可以私信我！会回和我互动多的！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 33,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2131312448200171556",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2052061938461638924",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1487,
+          "following_count": 141,
+          "like_count": 1079,
+          "listed_count": 1,
+          "media_count": 131,
+          "tweet_count": 887
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-27T09:26:57.000Z",
+        "description": "À la recherche du temps que je perds sur Twitter —— (pv : https://t.co/ALi2JVT8Uj)",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "boxd.it/3lopJ",
+                "end": 81,
+                "expanded_url": "https://boxd.it/3lopJ",
+                "start": 58,
+                "url": "https://t.co/ALi2JVT8Uj"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/aresceres",
+                "end": 23,
+                "expanded_url": "https://instagram.com/aresceres",
+                "start": 0,
+                "url": "https://t.co/8nYifb5ycG"
+              }
+            ]
+          }
+        },
+        "id": "1519246666242699266",
+        "is_identity_verified": false,
+        "location": "Paris, Texas",
+        "most_recent_tweet_id": "2131181063204651402",
+        "name": "marcel",
+        "pinned_tweet_id": "2126408994042650779",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1519246666242699266/1758379860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083699352367734784/OB9Ag-g3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 931,
+          "following_count": 610,
+          "like_count": 13888,
+          "listed_count": 1,
+          "media_count": 393,
+          "tweet_count": 5518
+        },
+        "url": "https://t.co/8nYifb5ycG",
+        "username": "ceresares",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
