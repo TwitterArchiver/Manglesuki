@@ -1,7 +1,7 @@
 {
   "name": "OnyxxOwl",
   "username": "@Manglesuki",
-  "bio": "我是Onyxx/小鸮｜爱人@TUTU16016｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser/🏍️凯越525X｜171cm/51kg｜请找我玩！",
+  "bio": "我是Onyxx/玄鸮｜ENTP｜女生｜泛性恋｜前药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser｜请找我玩！交朋友可以私信我！会回和我互动多的！",
   "location": "Night city",
   "link": "https://yaowubaike.ca/",
   "avatar": "avatar/avatar.jpg",
@@ -10,16 +10,11 @@
   "bio_entities": {
     "mentions": [
       {
-        "end": 23,
-        "start": 13,
-        "username": "TUTU16016"
-      },
-      {
-        "end": 56,
-        "start": 45,
+        "end": 44,
+        "start": 33,
         "username": "yaowubaike"
       }
     ]
   },
-  "_avatar_source": "https://pbs.twimg.com/profile_images/2077495322423738368/CahYMGJX_normal.jpg"
+  "_avatar_source": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg"
 }
